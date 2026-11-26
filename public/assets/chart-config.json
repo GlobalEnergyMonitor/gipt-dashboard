@@ -1,7 +1,8 @@
 {
     "28357074": {
         "title": "How has power capacity changed over time?",
-        "subtitle": "GEM-tracked operating power capacity by year since 2000, in gigawatts (GW)",
+        "subtitle": "GEM-tracked operating capacity by year since 2000, in gigawatts (GW)",
+        "footer_note":"Includes phases/units ≥ specific thresholds: solar 1MW; wind 10MW; hydro 30MW; geothermal 1MW; bioenergy 20MW; coal 30MW; oil & gas 50MW (20MW in EU & UK). No threshold used for nuclear. Oil/gas retirements for 2020 onwards.",
         "x_axis": "Year",
         "values": [
             "Coal","Oil and gas","Hydropower","Nuclear","Utility-scale solar",	"Wind",	"Bioenergy",	"Geothermal"
@@ -11,20 +12,29 @@
         "filterable": true,
         "filter_by": "Country"
     },
-        "28357088": {
-        "title": "How much power capacity is in development?",
-        "subtitle": "Power capacity in development by source and status, in gigawatts (GW)",
+    "31052160": {
+        "title": "Which power technologies are in development?",
+        "subtitle": "Capacity by technology and development stage, in gigawatts (GW)",
+        "footer_note":"Split wind and hydropower bars exclude capacity with an unknown subtype. Includes phases/units ≥ specific thresholds: solar 1MW; wind 10MW; hydro 30MW; geothermal 1MW; bioenergy 20MW; coal 30MW; oil & gas 50MW (20MW in EU & UK). No threshold used for nuclear.",
         "x_axis": "Source",
         "values": [
             "Construction", "Pre-construction", "Announced"],
         "dataset": "gipt_development_sept2026",
+        "view_toggle": {
+            "field": "Toggle sub technologies",
+            "labels": {
+                "Wind combined; hydro combined": "One bar per technology",
+                "Split wind": "Split wind and hydropower subgroups"
+            }
+        },
         "initial_state": "World",
         "filterable": true,
         "filter_by": "Country"
     },
     "28357094": {
-        "title": "How does power capacity break down by status?",
-        "subtitle": "Proportion (%) of power capacity by type and status",
+        "title": "How does the fossil and non-fossil mix vary by status?",
+        "subtitle": "Fossil and non-fossil shares of capacity by status (%)",
+        "footer_note":"Includes phases/units ≥ specific thresholds: solar 1MW; wind 10MW; hydro 30MW; geothermal 1MW; bioenergy 20MW; coal 30MW; oil & gas 50MW (20MW in EU & UK). No threshold used for nuclear.",        
         "x_axis": "Status",
         "values": [
             "Non-fossil", "Fossil"
@@ -37,6 +47,7 @@
     "28357105": {
         "title": "Who owns operating power facilities?",
         "subtitle": "Circles show operating capacity per parent/owner entity, in gigawatts (GW)",
+        "footer_note":"Includes phases/units ≥ specific thresholds: solar 1MW; wind 10MW; hydro 30MW; geothermal 1MW; bioenergy 20MW; coal 30MW; oil & gas 50MW (20MW in EU & UK). No threshold used for nuclear.",        
         "x_axis": "Parent",
         "values": [
             "Type"
@@ -49,7 +60,8 @@
     },
     "28357085": {
         "title": "How much power capacity has been added and retired?",
-        "subtitle": "Power capacity added and retired each year since 2000 by source, in gigawatts (GW)",
+        "subtitle": "Capacity added and retired each year since 2000 by source, in gigawatts (GW)",
+        "footer_note":"Includes phases/units ≥ specific thresholds: solar 1MW; wind 10MW; hydro 30MW; geothermal 1MW; bioenergy 20MW; coal 30MW; oil & gas 50MW (20MW in EU & UK). No threshold used for nuclear. Oil/gas retirements for 2020 onwards.",        
         "x_axis": "Year",
         "values": [
             "Coal", "Oil and gas", "Utility-scale solar", "Wind", "Nuclear", "Hydropower", "Bioenergy", "Geothermal","Coal retired", "Oil and gas retired", "Utility-scale solar retired", "Wind retired", "Nuclear retired", "Hydropower retired", "Bioenergy retired", "Geothermal retired"
@@ -62,6 +74,7 @@
     "28357100": {
         "title": "What is the age breakdown of operating power capacity?",
         "subtitle": "Capacity by age, in gigawatts (GW), with circles sized by proportion of total capacity per technology",
+        "footer_note":"Includes phases/units ≥ specific thresholds: solar 1MW; wind 10MW; hydro 30MW; geothermal 1MW; bioenergy 20MW; coal 30MW; oil & gas 50MW (20MW in EU & UK). No threshold used for nuclear. Showing capacity data for projects with known start year.",
         "x_axis": "Age Category",
         "values": ["Coal", "Oil and gas", "Utility-scale solar", "Wind", "Nuclear", "Hydropower", "Bioenergy", "Geothermal"],
         "dataset": "age_breakdown_sept2026",

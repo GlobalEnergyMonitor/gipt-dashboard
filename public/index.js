@@ -443,6 +443,7 @@ function renderMap(id, selected) {
 
 function implentGraph(id) {
   graphs[id] = {};
+  const toggle = config.charts[id].view_toggle;
 
   // Special case for the time-map chart
   if (id === "28357063") {
@@ -456,6 +457,13 @@ function implentGraph(id) {
         .then((response) => response.json())
         .then((options) => {
             const data = config.datasets[id];
+
+const footerNote = config.charts[id].footer_note;
+if (footerNote != null) {
+    options.state ??= {};
+    options.state.layout ??= {};
+    options.state.layout.footer_note = footerNote;
+}
             // 
             if (options.template === "@flourish/scatter" || (config.charts[id] && config.charts[id].type === "scatter")) {
                 const currentGraph = config.charts[id];
@@ -568,16 +576,18 @@ bindings: {
                     ...options.bindings,
                     data: {
                         ...options.bindings.data,
+                        ...(toggle && { filter: "View" }),
                         label: config.charts[id].x_axis,
                         value: config.charts[id].values
                     }
                 },
                 data: {
                     ...options.data,
-                    data: initialData(id),
+                    data: toggle ? developmentRows(id, getSelectedText()) : initialData(id),
                 },
                 state: {
                     ...options.state,
+                    ...(toggle && { sort_mode: "data" }),
                     layout: {
                         ...options.state.layout,
                         title: (config.charts[id].title || '').replace('{{country}}', ''),
@@ -587,7 +597,7 @@ bindings: {
                 }
             };
 
-            if (options.template === "@flourish/line-bar-pie") {
+            if (!toggle && options.template === "@flourish/line-bar-pie") {
                 graphs[id].opts.version = 25;
             }
 
@@ -595,11 +605,42 @@ bindings: {
         });
 }
 
+function developmentRows(id, country) {
+  const { filter_by, view_toggle, values } = config.charts[id];
+  const rows = config.datasets[id].filter(row => row[filter_by] === country);
+  const total = row => values.reduce((sum, stage) => sum + row[stage], 0);
+
+  const [combinedKey, splitKey] = Object.keys(view_toggle.labels);
+  const viewRows = key => rows.filter(row => row[view_toggle.field] === key)
+    .map(row => ({ ...row, View: view_toggle.labels[key] }));
+
+  // Flourish draws horizontal bars bottom-to-top, so the largest total goes last.
+  const combined = viewRows(combinedKey).sort((a, b) => total(a) - total(b));
+  const rank = new Map(combined.map((row, index) => [row.Source, index]));
+  const parent = {
+    'Onshore wind': 'Wind', 'Offshore wind': 'Wind',
+    'Pumped hydro': 'Hydropower', 'Non-pumped hydro': 'Hydropower'
+  };
+  const parentRank = row => rank.get(parent[row.Source] ?? row.Source);
+  const split = viewRows(splitKey).sort((a, b) =>
+    parentRank(a) - parentRank(b) || total(a) - total(b)
+  );
+  return [...combined, ...split];
+}
+
 function updateGraphs(selectedDisplay) {
   const graphIDs = config.dashboard.flourish_ids;
 
   graphIDs.forEach(id => {
     const currentGraph = config.charts[id];
+    if (currentGraph.view_toggle) {
+      graphs[id]?.flourish?.update({
+        bindings: graphs[id].opts.bindings,
+        data: { data: developmentRows(id, selectedDisplay) }
+      });
+      return;
+    }
+    if (!graphs[id]?.flourish && id !== "28357063") return;
 
     // --- Map special case ---
     if (id === "28357063") {

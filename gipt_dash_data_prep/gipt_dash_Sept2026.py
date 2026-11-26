@@ -1371,15 +1371,57 @@ development_type_order = sorted(
     key=lambda facility_type: type_display_names[facility_type],
 )
 
+pipeline = gipt_country.loc[gipt_country["Status"].isin(prospective_statuses)]
 development_by_country = (
-    gipt_country.loc[gipt_country["Status"].isin(prospective_statuses)]
-    .groupby(["Country/area", "Type", "Status"], as_index=False)[
+    pipeline.groupby(["Country/area", "Type", "Status"], as_index=False)[
         "Capacity (MW)"
     ]
     .sum()
 )
 
+# Classify only tracker labels that identify a subtype. "Mount unknown"
+# still identifies offshore wind. Mixed conventional/pumped plants have
+# pumping capability and are counted once, at their reported plant capacity.
+subtype_labels = {
+    "wind": {
+        "onshore": "Onshore wind",
+        "offshore hard mount": "Offshore wind",
+        "offshore floating": "Offshore wind",
+        "offshore mount unknown": "Offshore wind",
+    },
+    "hydropower": {
+        "pumped storage": "Pumped hydro",
+        "conventional and pumped storage": "Pumped hydro",
+        "conventional storage": "Non-pumped hydro",
+        "run-of-river": "Non-pumped hydro",
+        "conventional and run-of-river": "Non-pumped hydro",
+    },
+}
+subtype_order = {
+    "wind": ["Onshore wind", "Offshore wind"],
+    "hydropower": ["Pumped hydro", "Non-pumped hydro"],
+}
+split_order = [
+    source for kind in development_type_order
+    for source in subtype_order.get(kind, [type_display_names[kind]])
+]
+combined_order = [type_display_names[kind] for kind in development_type_order]
+all_types = [*development_type_order, *subtype_order["wind"], *subtype_order["hydropower"]]
+subtype_parts = []
+for kind, labels in subtype_labels.items():
+    records = pipeline.loc[pipeline["Type"].eq(kind)]
+    technology = records["Technology"].str.strip().str.lower()
+    subtype_parts.append(records.assign(Type=technology.map(labels)))
+
+# Unclassified rows remain in the parent totals only.
+subtypes_by_country = (
+    pd.concat(subtype_parts)
+    .groupby(["Country/area", "Type", "Status"], as_index=False)["Capacity (MW)"]
+    .sum()
+)
+development_by_country = pd.concat([development_by_country, subtypes_by_country])
 development_parts = []
+split_parts = []
 
 # Keep the section's scope setup local and use alphabetical source order to
 # match the existing development chart's category order.
@@ -1403,33 +1445,21 @@ for selection, member_countries in development_scopes:
         .sum()
         .unstack(fill_value=0.0)
         .reindex(
-            index=development_type_order,
+            index=all_types,
             columns=prospective_statuses,
             fill_value=0.0,
         )
     )
 
-    selection_development = pd.DataFrame(
-        {
-            "Country": selection,
-            "Source": [
-                type_display_names[facility_type]
-                for facility_type in development_type_order
-            ],
-            "Construction": development_wide["construction"].to_numpy(
-                dtype=float
-            ),
-            "Pre-construction": development_wide[
-                "pre-construction"
-            ].to_numpy(dtype=float),
-            "Announced": development_wide["announced"].to_numpy(
-                dtype=float
-            ),
-        }
-    )
-    development_parts.append(selection_development)
+    selection_data = development_wide.astype(float).div(1_000).rename(
+        index=type_display_names, columns=str.capitalize
+    ).rename_axis("Source")
+    selection_data.insert(0, "Country", selection)
+    development_parts.append(selection_data.loc[combined_order].reset_index())
+    split_parts.append(selection_data.loc[split_order].reset_index())
 
-development_capacity = pd.concat(development_parts, ignore_index=True)
+development_columns = ["Country", "Source", "Construction", "Pre-construction", "Announced"]
+development_capacity = pd.concat(development_parts, ignore_index=True)[development_columns]
 
 # Store every public summary-table capacity in GW. The Flourish development
 # visualisation must therefore use these values directly, without dividing by
@@ -1439,9 +1469,6 @@ development_value_columns = [
     "Pre-construction",
     "Announced",
 ]
-development_capacity[development_value_columns] = (
-    development_capacity[development_value_columns] / 1_000
-)
 
 if len(development_capacity) != len(dashboard_selections) * len(
     dashboard_type_order
@@ -1488,7 +1515,15 @@ if not np.allclose(
 ):
     raise ValueError("World development totals changed during country allocation")
 
-development_capacity.to_json(
+development_feed = pd.concat([
+    development_capacity.assign(**{"Toggle sub technologies": "Wind combined; hydro combined"}),
+    pd.concat(split_parts)[development_columns].assign(**{"Toggle sub technologies": "Split wind"}),
+], ignore_index=True)
+if len(development_feed) != len(development_scopes) * (len(combined_order) + len(split_order)):
+    raise ValueError("Development feed is missing country/view/source rows")
+if development_feed.duplicated(["Country", "Toggle sub technologies", "Source"]).any():
+    raise ValueError("Development feed contains duplicate country/view/source rows")
+development_feed.to_json(
     DEVELOPMENT_JSON_FILE,
     orient="records",
     indent=2,
@@ -1500,7 +1535,7 @@ development_capacity.to_csv(
     encoding="utf-8-sig",
 )
 
-print(f"Development rows written: {len(development_capacity):,}")
+print(f"Development chart rows written: {len(development_feed):,}")
 
 
 ################################################################################
