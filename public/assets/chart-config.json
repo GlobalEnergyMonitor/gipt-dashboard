@@ -1,7 +1,7 @@
 {
     "28357074": {
         "title": "How has power capacity changed over time?",
-        "subtitle": "Total operating power capacity by year since 2000, in gigawatts (GW)",
+        "subtitle": "GEM-tracked operating power capacity by year since 2000, in gigawatts (GW)",
         "x_axis": "Year",
         "values": [
             "Coal","Oil and gas","Hydropower","Nuclear","Utility-scale solar",	"Wind",	"Bioenergy",	"Geothermal"

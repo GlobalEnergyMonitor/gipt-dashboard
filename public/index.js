@@ -581,7 +581,8 @@ bindings: {
                     layout: {
                         ...options.state.layout,
                         title: (config.charts[id].title || '').replace('{{country}}', ''),
-                        subtitle: config.charts[id].subtitle || ''
+                        subtitle: config.charts[id].subtitle || '',
+                        footer_note: config.charts[id].footer_note ?? options.state.layout.footer_note
                     }
                 }
             };
