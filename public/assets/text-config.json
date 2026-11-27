@@ -1,7 +1,7 @@
 {
   "title": "Explore data in the Global Integrated Power Tracker",
   "footer": "All data comes from GEM's [Global Integrated Power Tracker](https://globalenergymonitor.org/projects/global-integrated-power-tracker/) and was last updated in September 2026. “In development” includes announced, pre-construction, and construction capacity.",
-  "dropdown_label": "Select a country or area: ",
+  "dropdown_label": "Select a country, area, region or group:",
   "no_data": "No data available for {{selected}}.",
   "dropdown": [
   {
@@ -9,20 +9,20 @@
     "overall_summary": "Globally, non-fossil capacity under construction is more than twice fossil capacity under construction and mainly comprises utility-scale solar, wind, and hydropower."
   },
   {
-    "Country": "BRICS",
-    "overall_summary": "In the BRICS, wind and utility-scale solar capacity in development is more than twice fossil capacity in development."
+    "Country": "BRICS+",
+    "overall_summary": "Across BRICS+, wind and utility-scale solar capacity in development is more than twice fossil capacity in development."
   },
   {
     "Country": "EU27",
     "overall_summary": "In the European Union, wind and utility-scale solar capacity in development is more than twelve times fossil capacity in development."
   },
   {
-    "Country": "G7",
+    "Country": "G7 (including EU27)",
     "overall_summary": "In the G7, including the EU27, wind and utility-scale solar capacity in development is about three times fossil capacity in development."
   },
   {
     "Country": "G20",
-    "overall_summary": "Utility-scale solar and wind are the two largest sources of capacity under construction in the G20. Together, they exceed fossil capacity under construction by more than 80%."
+    "overall_summary": "Utility-scale solar and wind are the two largest sources of capacity under construction in the G20 grouping, including the EU27 and African Union. Together, they exceed fossil capacity under construction by more than 80%."
   },
   {
     "Country": "OECD",

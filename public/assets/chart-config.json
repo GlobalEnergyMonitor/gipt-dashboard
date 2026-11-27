@@ -71,12 +71,34 @@
         "filterable": true,
         "filter_by": "Country"
     },
-    "28357100": {
+    "31061179": {
         "title": "What is the age breakdown of operating power capacity?",
-        "subtitle": "Capacity by age, in gigawatts (GW), with circles sized by proportion of total capacity per technology",
-        "footer_note":"Includes phases/units ≥ specific thresholds: solar 1MW; wind 10MW; hydro 30MW; geothermal 1MW; bioenergy 20MW; coal 30MW; oil & gas 50MW (20MW in EU & UK). No threshold used for nuclear. Showing capacity data for projects with known start year.",
-        "x_axis": "Age Category",
-        "values": ["Coal", "Oil and gas", "Utility-scale solar", "Wind", "Nuclear", "Hydropower", "Bioenergy", "Geothermal"],
+        "subtitle": "Operating capacity by technology and age, in gigawatts (GW)",
+        "footer_note":"Age = 2026 − Start year. Missing start years appear under Unknown age. Split wind and hydropower bars exclude capacity with an unknown subtype. Includes phases/units ≥ specific thresholds: solar 1MW; wind 10MW; hydro 30MW; geothermal 1MW; bioenergy 20MW; coal 30MW; oil & gas 50MW (20MW in EU & UK). No threshold used for nuclear.",
+        "x_axis": "Type",
+        "values": ["0-9 years", "10-19 years", "20-29 years", "30-39 years", "40-49 years", "50+ years", "Unknown age"],
+        "age_stacked": true,
+        "view_toggle": {
+            "field": "Toggle sub technologies",
+            "labels": {
+                "Wind combined; hydro combined": "One bar per technology",
+                "Split wind": "Split wind and hydropower subgroups"
+            }
+        },
+        "technology_markers": {
+            "Coal": "#7F142A",
+            "Oil and gas": "#CA4A50",
+            "Utility-scale solar": "#FFE366",
+            "Wind": "#65BD8B",
+            "Onshore wind": "#65BD8B",
+            "Offshore wind": "#65BD8B",
+            "Hydropower": "#099ED8",
+            "Pumped hydro": "#099ED8",
+            "Non-pumped hydro": "#099ED8",
+            "Nuclear": "#4A57A8",
+            "Bioenergy": "#A0AAE5",
+            "Geothermal": "#004F61"
+        },
         "dataset": "age_breakdown_sept2026",
         "initial_state": "World",
         "filterable": true,

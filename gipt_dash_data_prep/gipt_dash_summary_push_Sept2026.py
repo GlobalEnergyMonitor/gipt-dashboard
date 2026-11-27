@@ -11,6 +11,7 @@ outside this repository.
 """
 
 import argparse
+import json
 import os
 from pathlib import Path
 
@@ -105,9 +106,13 @@ CSV_UPLOADS = [
         "expected_columns": [
             "Country",
             "Type",
-            "Age Category",
-            "Capacity (GW)",
-            "Capacity %",
+            "0-9 years",
+            "10-19 years",
+            "20-29 years",
+            "30-39 years",
+            "40-49 years",
+            "50+ years",
+            "Unknown age",
         ],
     },
     {
@@ -126,13 +131,16 @@ CSV_UPLOADS = [
 def load_csvs():
     """Load the six generated CSVs and confirm that their schemas are current."""
     loaded_uploads = []
+    with (PUBLIC_DATA_DIRECTORY.parent / f"geographies_{OUTPUT_VERSION}.json").open(encoding="utf-8") as source:
+        sections = json.load(source)
+    aggregates = {"World", *sections["Country groups"], *sections["GEM regions"], *sections["GEM subregions"]}
 
     for upload in CSV_UPLOADS:
         csv_file = upload["csv_file"]
         if not csv_file.is_file():
             raise FileNotFoundError(
                 f"Missing generated CSV: {csv_file}\n"
-                "Run gipt_dash_Aug2026.py before publishing."
+                "Run gipt_dash_Sept2026.py before publishing."
             )
 
         dataframe = pd.read_csv(csv_file, keep_default_na=False)
@@ -145,6 +153,18 @@ def load_csvs():
             )
         if dataframe.empty:
             raise ValueError(f"Generated CSV is empty: {csv_file}")
+
+        # These charts omit places without qualifying observations (e.g. no
+        # known-age operating units). Use their feed to check CSV coverage.
+        if csv_file.name.startswith(("age_breakdown_", "ownership_", "GEM_capacity_stacked_")):
+            with csv_file.with_suffix(".json").open(encoding="utf-8") as source:
+                chart_places = {row["Country"] for row in json.load(source)}
+            if set(dataframe["Country"]) != chart_places:
+                raise ValueError(f"CSV and chart geography coverage differ: {csv_file.name}")
+        else:
+            missing = aggregates.difference(dataframe["Country"])
+            if missing:
+                raise ValueError(f"{csv_file.name} is missing dashboard geographies: {sorted(missing)}")
 
         loaded_uploads.append({**upload, "dataframe": dataframe})
 
@@ -235,7 +255,7 @@ def main():
         print(
             f"  {upload['csv_file'].name} -> {upload['tab_name']} "
             f"({len(dataframe):,} data rows x "
-            f"{len(dataframe.columns)} columns)"
+            f"{len(dataframe.columns)} columns, {dataframe['Country'].nunique()} geographies)"
         )
 
     should_publish = PUBLISH_TO_GOOGLE_SHEETS or arguments.publish

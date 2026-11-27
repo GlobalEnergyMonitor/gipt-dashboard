@@ -1157,7 +1157,7 @@
     "lng_min": 19.07,
     "lng_max": 20.07
   },
-  "BRICS": {
+  "BRICS+": {
     "lat_min": -20,
     "lat_max": 60,
     "lng_min": -73.17,
@@ -1169,7 +1169,7 @@
     "lng_min": -150.0,
     "lng_max": 150.0
   },
-  "G7": {
+  "G7 (including EU27)": {
     "lat_min": 15,
     "lat_max": 65,
     "lng_min": -159.99,

@@ -4,7 +4,15 @@
     "overall_summary":" "
   },
   {
-    "Country":"BRICS",
+    "Country":"African Union",
+    "overall_summary":" "
+  },
+  {
+    "Country":"BRICS (original five)",
+    "overall_summary":" "
+  },
+  {
+    "Country":"BRICS+",
     "overall_summary":" "
   },
   {
@@ -12,7 +20,11 @@
     "overall_summary":" "
   },
   {
-    "Country":"G7",
+    "Country":"G7 (excluding EU27)",
+    "overall_summary":" "
+  },
+  {
+    "Country":"G7 (including EU27)",
     "overall_summary":" "
   },
   {
@@ -24,7 +36,107 @@
     "overall_summary":" "
   },
   {
-    "Country":"African Union",
+    "Country":"Least developed countries (LDC)",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Africa",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Americas",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Asia",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Europe",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Oceania",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Central Asia",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Eastern Asia",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Eastern Europe",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Melanesia",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Northern Africa",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Northern America",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Northern Europe",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Polynesia",
+    "overall_summary":" "
+  },
+  {
+    "Country":"South-eastern Asia",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Southern Asia",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Southern Europe",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Western Asia",
+    "overall_summary":" "
+  },
+  {
+    "Country":"Western Europe",
     "overall_summary":" "
   },
   {

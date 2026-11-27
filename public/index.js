@@ -10,8 +10,9 @@ const tickers = {
 getData();
 
 async function getData() {
-    const urls = ["./assets/page-config.json", "./assets/chart-config.json", "./assets/text-config.json", "./assets/map-bounds_edit.json"];
-    const keys = ["dashboard", "charts", "text", "mapBounds"];
+    const urls = ["./assets/page-config.json", "./assets/chart-config.json", "./assets/text-config.json", "./assets/map-bounds_edit.json",
+        "./assets/geographies_sept2026.json", "./assets/map-bounds_sept2026.json"];
+    const keys = ["dashboard", "charts", "text", "mapBounds", "geographies", "calculatedBounds"];
     const promises = [];
     for (const url of urls) {
         promises.push(fetch(url));
@@ -74,46 +75,53 @@ async function getData() {
         })
 }
 
+let selectedGeography;
+
 function implementDropdown() {
-  if (!config.text.dropdown_label) {
-    throw new Error('input_label not found or does not match input type. Check page and text configs');
+  const container = document.querySelector('.controls-container');
+  container.classList.add('controls-container--dropdown');
+  container.setAttribute('role', 'group');
+  container.setAttribute('aria-label', config.text.dropdown_label);
+
+  function makeSelect(id, labelText, placeholder) {
+    const field = document.createElement('div');
+    const label = document.createElement('label');
+    label.htmlFor = id;
+    label.textContent = labelText;
+    const select = document.createElement('select');
+    select.id = id;
+    const prompt = new Option(placeholder, '');
+    prompt.disabled = true;
+    select.add(prompt);
+    field.append(label, select);
+    container.appendChild(field);
+    return select;
   }
 
-  const label = document.createElement('label');
-  label.innerHTML = markdownToHTML(config.text.dropdown_label);
-  label.for = "dropdown-selection";
-
-  const dropdownEl = document.createElement('select');
-  dropdownEl.id = "dropdown-selection";
-
-  if (!config.text.dropdown) {
-    throw new Error('page-config specifies input of dropdown but text-config does not match');
+  const regions = makeSelect('region-selection', 'Regions & groups', 'Select a region or group');
+  const countries = makeSelect('country-selection', 'Countries & areas', 'Select a country or area');
+  selectedGeography = config.dashboard.input_default;
+  regions.add(new Option(selectedGeography, selectedGeography));
+  for (const [heading, names] of Object.entries(config.geographies)) {
+    if (heading === 'Countries and areas') {
+      for (const name of names) countries.add(new Option(name, name));
+    } else {
+      const group = document.createElement('optgroup');
+      group.label = heading;
+      for (const name of names) group.appendChild(new Option(name, name));
+      regions.add(group);
+    }
   }
-
-  let dropdownData = (typeof config.dashboard.input_filter === 'string')
-    ? config.text.dropdown.map(entry => entry[config.dashboard.input_filter])
-    : config.dashboard.input_filter;
-
-  dropdownData.forEach(input => {
-    const opt = document.createElement('option');
-    opt.value = formatName(input); // formatted for uniqueness
-    opt.text = input;              // display string from dataset
-    dropdownEl.appendChild(opt);
-  });
-
-  const controlsContainer = document.querySelector('.controls-container');
-  controlsContainer.appendChild(label);
-  controlsContainer.appendChild(dropdownEl);
-  controlsContainer.classList.add('controls-container--dropdown');
-
-  const onSelect = (evt) => {
-    // ✅ Use the visible label directly instead of trying to reverse map
-    const selectedDisplay = evt.target.options[evt.target.selectedIndex].text;
-    updateSummaries(selectedDisplay);
-    updateGraphs(selectedDisplay);
-  };
-
-  dropdownEl.addEventListener('change', onSelect, { passive: true });
+  regions.value = selectedGeography;
+  countries.value = '';
+  for (const [select, other] of [[regions, countries], [countries, regions]]) {
+    select.addEventListener('change', () => {
+      selectedGeography = select.value;
+      other.value = '';
+      updateSummaries(selectedGeography);
+      updateGraphs(selectedGeography);
+    });
+  }
 }
 
 function implementFilterButtons() {
@@ -292,12 +300,12 @@ function updateSummaries(selectedDisplay) {
 }
 function filterSummaries(key, selected) {
     const summaryObj = config.text[(config.dashboard.input_type === 'dropdown') ? 'dropdown' : 'buttons'];
-    return summaryObj.filter(entry => entry[key] === selected)[0];
+    return summaryObj.find(entry => entry[key] === selected) || {};
 }
 
 function updateOverallSummary(summaryTextObj) {
     document.querySelector('.dashboard-intro--para').innerHTML =
-        markdownToHTML((summaryTextObj.overall_summary) ? summaryTextObj.overall_summary : '');
+        markdownToHTML(summaryTextObj?.overall_summary || '');
 }
 
 function updateGraphSummaries(selectedDisplay, summaryTextObj) {
@@ -395,7 +403,7 @@ function renderMap(id, selected) {
     entry["Capacity (MW)"]
   ]);
 
-  const bounds = config.mapBounds[selected] || config.mapBounds["World"];
+  const bounds = config.mapBounds[selected] || config.calculatedBounds[selected] || config.mapBounds.World;
   const containerId = `chart-${id}`;
   const container = document.querySelector(`#${containerId}`);
 
@@ -444,6 +452,7 @@ function renderMap(id, selected) {
 function implentGraph(id) {
   graphs[id] = {};
   const toggle = config.charts[id].view_toggle;
+  const ageChart = config.charts[id].age_stacked;
 
   // Special case for the time-map chart
   if (id === "28357063") {
@@ -575,7 +584,7 @@ bindings: {
                 bindings: {
                     ...options.bindings,
                     data: {
-                        ...options.bindings.data,
+                        ...(ageChart ? {} : options.bindings.data),
                         ...(toggle && { filter: "View" }),
                         label: config.charts[id].x_axis,
                         value: config.charts[id].values
@@ -583,11 +592,28 @@ bindings: {
                 },
                 data: {
                     ...options.data,
-                    data: toggle ? developmentRows(id, getSelectedText()) : initialData(id),
+                    data: toggle ? toggledRows(id, getSelectedText())
+                        : ageChart ? initialData(id).slice().reverse() : initialData(id),
                 },
                 state: {
                     ...options.state,
                     ...(toggle && { sort_mode: "data" }),
+                    ...(ageChart && {
+                        sort_mode: "data",
+                        stack_labels: false,
+                        color: {
+                            ...options.state.color,
+                            categorical_custom_palette: [
+                                "0-9 years: #cbd1ef",
+                                "10-19 years: #a9b5e5",
+                                "20-29 years: #8799d9",
+                                "30-39 years: #697fc8",
+                                "40-49 years: #4a57a8",
+                                "50+ years: #2c3470",
+                                "Unknown age: #929ba1"
+                            ].join("\n")
+                        }
+                    }),
                     layout: {
                         ...options.state.layout,
                         title: (config.charts[id].title || '').replace('{{country}}', ''),
@@ -602,7 +628,72 @@ bindings: {
             }
 
             graphs[id].flourish = new Flourish.Live(graphs[id].opts);
+            if (ageChart) addTechnologyMarkers(id);
         });
+}
+
+function addTechnologyMarkers(id) {
+  // The proxied Flourish iframe is same-origin; its SVG labels redraw on data updates.
+  const colours = config.charts[id]?.technology_markers;
+  if (!colours) return;
+  let attachedIframe;
+
+  const install = () => {
+    const iframe = graphs[id]?.flourish?.iframe;
+    if (!iframe) return false;
+    if (iframe !== attachedIframe) {
+      iframe.addEventListener('load', install);
+      attachedIframe = iframe;
+    }
+    let doc;
+    try {
+      doc = iframe.contentDocument;
+    } catch {
+      return;
+    }
+    if (!doc?.body || doc.URL === 'about:blank') return false;
+    if (doc.giptTechnologyMarkerObserver) return true;
+
+    const decorate = () => {
+      for (const label of doc.querySelectorAll('svg text')) {
+        const name = label.querySelector('tspan:not([data-gipt-technology-marker])')?.textContent?.trim();
+        const colour = colours[name];
+        if (!colour) continue;
+        label.style.fontSize = iframe.clientWidth < 600 ? '12px' : '14px';
+
+        let marker = label.querySelector('[data-gipt-technology-marker]');
+        if (!marker) {
+          marker = doc.createElementNS('http://www.w3.org/2000/svg', 'tspan');
+          marker.setAttribute('data-gipt-technology-marker', '');
+          marker.setAttribute('dx', '0');
+          marker.setAttribute('font-size', '1.3em');
+          marker.textContent = '●';
+          label.appendChild(marker);
+        }
+        marker.setAttribute('fill', colour);
+        if (name === 'Utility-scale solar') {
+          marker.setAttribute('stroke', '#9b7f00');
+          marker.setAttribute('stroke-width', '0.6');
+        }
+      }
+    };
+
+    doc.giptTechnologyMarkerObserver = new MutationObserver(decorate);
+    doc.giptTechnologyMarkerObserver.observe(doc.body, {
+      childList: true,
+      characterData: true,
+      subtree: true
+    });
+    new ResizeObserver(decorate).observe(iframe);
+    decorate();
+    return true;
+  };
+
+  const wait = setInterval(() => {
+    if (install()) clearInterval(wait);
+  }, 200);
+  setTimeout(() => clearInterval(wait), 15000);
+  if (install()) clearInterval(wait);
 }
 
 function developmentRows(id, country) {
@@ -628,6 +719,18 @@ function developmentRows(id, country) {
   return [...combined, ...split];
 }
 
+function toggledRows(id, country) {
+  if (!config.charts[id].age_stacked) return developmentRows(id, country);
+
+  const { filter_by, view_toggle } = config.charts[id];
+  const rows = config.datasets[id].filter(row => row[filter_by] === country);
+  const viewRows = key => rows
+    .filter(row => row[view_toggle.field] === key)
+    .map(row => ({ ...row, View: view_toggle.labels[key] }))
+    .reverse(); // Flourish draws horizontal bars bottom-to-top.
+  return Object.keys(view_toggle.labels).flatMap(viewRows);
+}
+
 function updateGraphs(selectedDisplay) {
   const graphIDs = config.dashboard.flourish_ids;
 
@@ -636,7 +739,10 @@ function updateGraphs(selectedDisplay) {
     if (currentGraph.view_toggle) {
       graphs[id]?.flourish?.update({
         bindings: graphs[id].opts.bindings,
-        data: { data: developmentRows(id, selectedDisplay) }
+        ...(currentGraph.age_stacked && {
+          state: graphs[id].opts.state
+        }),
+        data: { data: toggledRows(id, selectedDisplay) }
       });
       return;
     }
@@ -661,6 +767,20 @@ function updateGraphs(selectedDisplay) {
           : filterDataOnColumnName(selectedDisplay, id);
       }
     }
+
+    // Some geographies have no qualifying history, age or ownership records.
+    const container = document.getElementById(`chart-${id}`);
+    const emptyMessage = container.querySelector('.no-chart-data');
+    if (!filteredData.length) {
+      const message = emptyMessage || document.createElement('p');
+      message.className = 'no-chart-data';
+      message.textContent = `${currentGraph.title} ${config.text.no_data.replace('{{selected}}', selectedDisplay)}`;
+      if (!emptyMessage) container.appendChild(message);
+      container.classList.add('chart-empty');
+      return;
+    }
+    container.classList.remove('chart-empty');
+    emptyMessage?.remove();
 
 // --- Scatter ---
 const isScatter =
@@ -740,7 +860,6 @@ if (isScatter) {
     }
 
     // --- Default ---
-    if (filteredData.length !== 0) {
       graphs[id].flourish.update({
         template: graphs[id].opts.template,
         version: graphs[id].opts.version,
@@ -750,15 +869,11 @@ if (isScatter) {
         base_visualisation_id: id,
         bindings: graphs[id].opts.bindings,
         state: graphs[id].opts.state,
-        data: { data: filteredData },
+        data: { data: currentGraph.age_stacked ? filteredData.slice().reverse() : filteredData },
         animate: true
       });
       const iframe = document.querySelector(`#chart-${id} iframe`);
       if (iframe) iframe.style.opacity = 1;
-    } else {
-      const iframe = document.querySelector(`#chart-${id} iframe`);
-      if (iframe) iframe.style.opacity = 0.3;
-    }
   });
 }
 
@@ -818,18 +933,13 @@ function filterTickerData(key) {
 
 function getSelectedText() {
     if (config.dashboard.input_type === 'dropdown') {
-        const dropdown = document.querySelector('select');
-        return dropdown[dropdown.selectedIndex].text;
+        return selectedGeography;
     } else if (config.dashboard.input_type === 'buttons') {
         const selectedButton = document.querySelector('input[name="filter"]:checked');
         return selectedButton.text;
     }
 }
 
-function getSelectedButton() {
-    const dropdown = document.querySelector('select');
-    return dropdown[dropdown.selectedIndex].text;
-}
 
 function markdownToHTML(string) {
     return converter.makeHtml(string).replace(/<\/?p[^>]*>/g, '');;

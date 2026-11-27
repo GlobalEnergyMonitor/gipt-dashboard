@@ -11,6 +11,10 @@ body {
     text-align: left;
 }
 
+.chart-empty iframe {
+    display: none;
+}
+
 
 .vis-container {
     position: relative;
@@ -45,7 +49,22 @@ background-color: white;
 }
 
 .controls-container--dropdown {
-    max-width: 450px;
+    max-width: 48rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .5rem 1.25rem;
+    text-align: left;
+}
+
+.controls-container--dropdown select {
+    display: block;
+    box-sizing: border-box;
+}
+
+@media (max-width: 36rem) {
+    .controls-container--dropdown {
+        grid-template-columns: minmax(0, 1fr);
+    }
 }
 
 .dashboard-intro {
@@ -69,7 +88,7 @@ background-color: white;
     border-radius: 0;
     height: 2.5rem;
     font-size: 1.35rem;
-    padding: 0 0.25rem;
+    padding: 0 1.5rem 0 .25rem;
     width: 100%;
 }
 

@@ -7,14 +7,30 @@ World,Nuclear,90.8865,92.133,213.45
 World,Oil and gas,262.0961,523.981254,349.84
 World,Utility-scale solar,443.7691976086513,1071.6093683836505,731.8975219874002
 World,Wind,314.2951,1299.8256999999999,1037.9728
-BRICS,Bioenergy,3.2167,2.6075,1.281
-BRICS,Coal,252.596,176.429,271.765
-BRICS,Geothermal,0.855,1.385,1.681
-BRICS,Hydropower,279.957,109.542,375.85
-BRICS,Nuclear,62.715,37.691,102.878
-BRICS,Oil and gas,53.0503,111.3331,82.0972
-BRICS,Utility-scale solar,355.46339773279743,496.3190177214581,332.98260872620676
-BRICS,Wind,256.8066,435.43809999999996,439.8551
+African Union,Bioenergy,0.258,0.5625,0.3015
+African Union,Coal,2.785,5.57,8.06
+African Union,Geothermal,0.363,1.772,0.702
+African Union,Hydropower,8.203,38.206,4.735
+African Union,Nuclear,4.8,6.124,21.4
+African Union,Oil and gas,15.7657,19.424,26.801
+African Union,Utility-scale solar,21.2878939191778,92.04475919789363,124.43673488796472
+African Union,Wind,19.9845,95.63669999999999,50.684
+BRICS (original five),Bioenergy,3.0637,2.5275,1.121
+BRICS (original five),Coal,246.676,170.909,264.205
+BRICS (original five),Geothermal,0.0,0.036,0.103
+BRICS (original five),Hydropower,273.436,89.606,373.812
+BRICS (original five),Nuclear,56.858,31.334,100.688
+BRICS (original five),Oil and gas,36.9923,98.99810000000001,66.9722
+BRICS (original five),Utility-scale solar,341.2019360335493,475.13214460401787,290.37060457135914
+BRICS (original five),Wind,242.7396,400.41909999999996,438.21459999999996
+BRICS+,Bioenergy,3.2167,2.6075,1.281
+BRICS+,Coal,252.596,176.429,271.765
+BRICS+,Geothermal,0.855,1.385,1.681
+BRICS+,Hydropower,279.957,109.542,375.85
+BRICS+,Nuclear,62.715,37.691,102.878
+BRICS+,Oil and gas,53.0503,111.3331,82.0972
+BRICS+,Utility-scale solar,355.46339773279743,496.3190177214581,332.98260872620676
+BRICS+,Wind,256.8066,435.43809999999996,439.8551
 EU27,Bioenergy,0.6884,0.6169,0.99
 EU27,Coal,0.1,0.0,0.0
 EU27,Geothermal,0.034,0.1365,0.075
@@ -23,14 +39,22 @@ EU27,Nuclear,3.001,20.714,22.81
 EU27,Oil and gas,16.2379,26.329804,15.812
 EU27,Utility-scale solar,18.11910579021436,174.52300620328592,49.776645367550415
 EU27,Wind,11.2655,336.9355,98.2261
-G7,Bioenergy,1.2684000000000002,1.9036,1.318
-G7,Coal,0.1,1.75,3.0
-G7,Geothermal,0.2983,2.1605,2.725
-G7,Hydropower,1.877,64.734,20.663
-G7,Nuclear,14.0615,36.84,56.662
-G7,Oil and gas,72.44170000000001,274.928154,144.6248
-G7,Utility-scale solar,44.0241261437746,286.8497617907719,87.73342594558099
-G7,Wind,39.1825,487.7035,157.2233
+G7 (excluding EU27),Bioenergy,0.675,1.4926,0.366
+G7 (excluding EU27),Coal,0.0,1.75,3.0
+G7 (excluding EU27),Geothermal,0.2723,2.024,2.662
+G7 (excluding EU27),Hydropower,0.41,50.191,13.9
+G7 (excluding EU27),Nuclear,11.0605,19.426,40.452
+G7 (excluding EU27),Oil and gas,59.629,259.356354,137.5128
+G7 (excluding EU27),Utility-scale solar,27.423885915559353,126.6576151151823,41.02795336673645
+G7 (excluding EU27),Wind,31.503400000000003,206.6605,91.7937
+G7 (including EU27),Bioenergy,1.2684000000000002,1.9036,1.318
+G7 (including EU27),Coal,0.1,1.75,3.0
+G7 (including EU27),Geothermal,0.2983,2.1605,2.725
+G7 (including EU27),Hydropower,1.877,64.734,20.663
+G7 (including EU27),Nuclear,14.0615,36.84,56.662
+G7 (including EU27),Oil and gas,72.44170000000001,274.928154,144.6248
+G7 (including EU27),Utility-scale solar,44.0241261437746,286.8497617907719,87.73342594558099
+G7 (including EU27),Wind,39.1825,487.7035,157.2233
 G20,Bioenergy,4.9091000000000005,5.248600000000001,3.2215
 G20,Coal,254.831,184.977,282.825
 G20,Geothermal,1.4707999999999999,5.2368999999999994,5.2926
@@ -47,14 +71,214 @@ OECD,Nuclear,24.4615,32.938,68.962
 OECD,Oil and gas,89.16980000000001,284.626054,167.15390000000002
 OECD,Utility-scale solar,51.138997280610965,400.2125929625632,168.13990204462326
 OECD,Wind,44.154900000000005,648.0209,371.4183
-African Union,Bioenergy,0.258,0.5625,0.3015
-African Union,Coal,2.785,5.57,8.06
-African Union,Geothermal,0.363,1.772,0.702
-African Union,Hydropower,8.203,38.206,4.735
-African Union,Nuclear,4.8,6.124,21.4
-African Union,Oil and gas,15.7657,19.424,26.801
-African Union,Utility-scale solar,21.2878939191778,92.04475919789363,124.43673488796472
-African Union,Wind,19.9845,95.63669999999999,50.684
+Least developed countries (LDC),Bioenergy,0.09,0.326,0.078
+Least developed countries (LDC),Coal,1.935,5.035,8.58
+Least developed countries (LDC),Geothermal,0.1,0.35,0.301
+Least developed countries (LDC),Hydropower,15.106,51.369,23.961
+Least developed countries (LDC),Nuclear,2.4,0.0,18.0
+Least developed countries (LDC),Oil and gas,6.562,10.045,17.167
+Least developed countries (LDC),Utility-scale solar,1.9622088080882245,29.35306754027626,65.59315819750732
+Least developed countries (LDC),Wind,0.513,24.6742,49.018
+Landlocked developing countries (LLDC),Bioenergy,0.29,0.183,0.2355
+Landlocked developing countries (LLDC),Coal,3.625,12.625,14.95
+Landlocked developing countries (LLDC),Geothermal,0.17,0.33,0.034
+Landlocked developing countries (LLDC),Hydropower,16.639,44.239,19.162
+Landlocked developing countries (LLDC),Nuclear,0.11,3.2,25.31
+Landlocked developing countries (LLDC),Oil and gas,9.6575,11.446,4.772
+Landlocked developing countries (LLDC),Utility-scale solar,3.558516907519606,12.705944927404307,33.70263631270739
+Landlocked developing countries (LLDC),Wind,1.008,6.0921,54.163
+Small island developing states (SIDS),Bioenergy,0.093,0.055,0.0
+Small island developing states (SIDS),Coal,0.0,0.0,0.0
+Small island developing states (SIDS),Geothermal,0.13,0.017,0.09
+Small island developing states (SIDS),Hydropower,0.204,1.023,0.068
+Small island developing states (SIDS),Nuclear,0.0,0.0,0.0
+Small island developing states (SIDS),Oil and gas,2.91,1.843,1.245
+Small island developing states (SIDS),Utility-scale solar,0.5552026909323116,3.6517286099821256,3.654478246678942
+Small island developing states (SIDS),Wind,0.233,0.0902,1.159
+Non-OECD (excluding China),Bioenergy,2.3522,2.4501,1.4545
+Non-OECD (excluding China),Coal,56.0295,87.367,76.747
+Non-OECD (excluding China),Geothermal,1.5066,3.958,3.041
+Non-OECD (excluding China),Hydropower,71.184,176.204,179.7
+Non-OECD (excluding China),Nuclear,23.012,41.977,84.826
+Non-OECD (excluding China),Oil and gas,140.0341,159.5026,135.3695
+Non-OECD (excluding China),Utility-scale solar,156.05117898449328,361.45086218599596,340.2610659153896
+Non-OECD (excluding China),Wind,55.6275,274.59090000000003,491.95009999999996
+Africa,Bioenergy,0.258,0.5625,0.3015
+Africa,Coal,2.785,5.57,8.06
+Africa,Geothermal,0.363,1.772,0.702
+Africa,Hydropower,8.203,38.206,4.735
+Africa,Nuclear,4.8,6.124,21.4
+Africa,Oil and gas,15.7657,19.424,26.801
+Africa,Utility-scale solar,21.2878939191778,92.04475919789363,124.43673488796472
+Africa,Wind,19.9845,95.63669999999999,50.884
+Americas,Bioenergy,1.2462,0.9566,0.116
+Americas,Coal,0.0,1.25,3.0
+Americas,Geothermal,0.561,2.171,2.9445
+Americas,Hydropower,3.171,62.166,31.77
+Americas,Nuclear,2.9015,11.516,30.482
+Americas,Oil and gas,66.4711,248.63325,143.7442
+Americas,Utility-scale solar,34.35556144093946,258.35519958225746,91.85378411449585
+Americas,Wind,22.049100000000003,117.2466,314.20779999999996
+Asia,Bioenergy,3.0615,3.5761,2.674
+Asia,Coal,255.4405,194.249,283.278
+Asia,Geothermal,0.9084,2.2989,2.0776
+Asia,Hydropower,309.348,171.384,421.646
+Asia,Nuclear,71.304,36.175,115.877
+Asia,Oil and gas,153.66479999999999,202.8434,146.7657
+Asia,Utility-scale solar,363.4336460151407,453.1075805639809,395.9769362755099
+Asia,Wind,249.37680000000003,551.912,368.5856
+Europe,Bioenergy,1.4934,1.1765999999999999,1.032
+Europe,Coal,2.075,2.505,3.887
+Europe,Geothermal,0.081,0.1465,0.158
+Europe,Hydropower,2.889,34.985,11.128
+Europe,Nuclear,11.881,38.318,45.691
+Europe,Oil and gas,25.3595,51.803404,27.137
+Europe,Utility-scale solar,21.003116318916078,211.27598665451066,56.66629314277789
+Europe,Wind,21.0257,441.3028,135.81539999999998
+Oceania,Bioenergy,0.0,0.055,0.151
+Oceania,Coal,0.0,0.945,0.0
+Oceania,Geothermal,0.15,0.067,0.131
+Oceania,Hydropower,2.25,12.783,1.0
+Oceania,Nuclear,0.0,0.0,0.0
+Oceania,Oil and gas,0.835,1.2772000000000001,5.3921
+Oceania,Utility-scale solar,3.6889799144772852,56.82584238500771,62.96377356665174
+Oceania,Wind,1.859,93.72760000000001,168.48
+Australia and New Zealand,Bioenergy,0.0,0.055,0.151
+Australia and New Zealand,Coal,0.0,0.945,0.0
+Australia and New Zealand,Geothermal,0.15,0.067,0.101
+Australia and New Zealand,Hydropower,2.25,11.925,1.0
+Australia and New Zealand,Nuclear,0.0,0.0,0.0
+Australia and New Zealand,Oil and gas,0.835,1.2112,5.3921
+Australia and New Zealand,Utility-scale solar,3.654806964285714,56.74644526623376,62.74331212987013
+Australia and New Zealand,Wind,1.859,93.72760000000001,168.438
+Central Asia,Bioenergy,0.05,0.0,0.202
+Central Asia,Coal,0.14,6.0,4.805
+Central Asia,Geothermal,0.0,0.0,0.0
+Central Asia,Hydropower,5.045,4.817,4.614
+Central Asia,Nuclear,0.11,3.2,6.11
+Central Asia,Oil and gas,9.5075,6.315,3.16
+Central Asia,Utility-scale solar,0.757,1.9897903225806453,18.759623548387097
+Central Asia,Wind,0.097,2.19,42.962
+Eastern Asia,Bioenergy,2.4595,2.2845,1.468
+Eastern Asia,Coal,204.571,115.989,219.758
+Eastern Asia,Geothermal,0.0593,0.0635,0.03
+Eastern Asia,Hydropower,248.772,62.23,272.182
+Eastern Asia,Nuclear,55.137,17.218,59.662
+Eastern Asia,Oil and gas,39.9552,89.96140000000001,68.49130000000001
+Eastern Asia,Utility-scale solar,237.4395208063666,310.9813479938429,225.3030139422604
+Eastern Asia,Wind,217.7383,422.8383,219.77179999999998
+Eastern Europe,Bioenergy,0.4134,0.1765,0.01
+Eastern Europe,Coal,2.075,1.455,3.887
+Eastern Europe,Geothermal,0.006,0.0065,0.133
+Eastern Europe,Hydropower,0.84,8.717,3.682
+Eastern Europe,Nuclear,8.441,27.108,28.681
+Eastern Europe,Oil and gas,16.8476,19.947100000000002,8.8
+Eastern Europe,Utility-scale solar,1.9824557801268627,5.640117486431541,3.413591741288103
+Eastern Europe,Wind,2.3131999999999997,14.1269,12.4416
+Latin America and the Caribbean,Bioenergy,1.1812,0.6226,0.0
+Latin America and the Caribbean,Coal,0.0,0.0,0.0
+Latin America and the Caribbean,Geothermal,0.354,0.167,0.2945
+Latin America and the Caribbean,Hydropower,3.171,22.018,19.847
+Latin America and the Caribbean,Nuclear,1.405,0.0,1.2
+Latin America and the Caribbean,Oil and gas,13.369299999999999,18.0104,29.7546
+Latin America and the Caribbean,Utility-scale solar,11.195319774879227,175.0009393453462,54.04611245252517
+Latin America and the Caribbean,Wind,3.9998,46.8438,293.747
+Melanesia,Bioenergy,0.0,0.0,0.0
+Melanesia,Coal,0.0,0.0,0.0
+Melanesia,Geothermal,0.0,0.0,0.03
+Melanesia,Hydropower,0.0,0.858,0.0
+Melanesia,Nuclear,0.0,0.0,0.0
+Melanesia,Oil and gas,0.0,0.066,0.0
+Melanesia,Utility-scale solar,0.0,0.017320536398467434,0.06223599616858237
+Melanesia,Wind,0.0,0.0,0.0
+Micronesia (GEM subregion),Bioenergy,0.0,0.0,0.0
+Micronesia (GEM subregion),Coal,0.0,0.0,0.0
+Micronesia (GEM subregion),Geothermal,0.0,0.0,0.0
+Micronesia (GEM subregion),Hydropower,0.0,0.0,0.0
+Micronesia (GEM subregion),Nuclear,0.0,0.0,0.0
+Micronesia (GEM subregion),Oil and gas,0.0,0.0,0.0
+Micronesia (GEM subregion),Utility-scale solar,0.007021839080459769,0.062076582375478924,0.15822544061302682
+Micronesia (GEM subregion),Wind,0.0,0.0,0.0
+Northern Africa,Bioenergy,0.153,0.0,0.1
+Northern Africa,Coal,0.0,0.0,0.0
+Northern Africa,Geothermal,0.0,0.0,0.0
+Northern Africa,Hydropower,0.3,2.5,0.428
+Northern Africa,Nuclear,4.8,0.0,0.0
+Northern Africa,Oil and gas,13.096,2.16,8.367
+Northern Africa,Utility-scale solar,12.877003217105262,40.81058164473684,35.053969736842106
+Northern Africa,Wind,14.318,65.5125,2.082
+Northern America,Bioenergy,0.065,0.334,0.116
+Northern America,Coal,0.0,1.25,3.0
+Northern America,Geothermal,0.207,2.004,2.65
+Northern America,Hydropower,0.0,40.148,11.923
+Northern America,Nuclear,1.4965,11.516,29.282
+Northern America,Oil and gas,53.101800000000004,230.62285,113.98960000000001
+Northern America,Utility-scale solar,23.160241666060237,83.35426023691126,37.80767166197067
+Northern America,Wind,18.049300000000002,70.4028,20.4608
+Northern Europe,Bioenergy,0.86,0.6232000000000001,0.153
+Northern Europe,Coal,0.0,0.0,0.0
+Northern Europe,Geothermal,0.047,0.005,0.0
+Northern Europe,Hydropower,0.093,13.036,1.045
+Northern Europe,Nuclear,3.44,4.61,9.31
+Northern Europe,Oil and gas,3.3002,15.342300000000002,6.6525
+Northern Europe,Utility-scale solar,3.700022101080247,49.75340022222222,11.799372561728394
+Northern Europe,Wind,10.988800000000001,268.5582,67.71260000000001
+Polynesia,Bioenergy,0.0,0.0,0.0
+Polynesia,Coal,0.0,0.0,0.0
+Polynesia,Geothermal,0.0,0.0,0.0
+Polynesia,Hydropower,0.0,0.0,0.0
+Polynesia,Nuclear,0.0,0.0,0.0
+Polynesia,Oil and gas,0.0,0.0,0.0
+Polynesia,Utility-scale solar,0.027151111111111112,0.0,0.0
+Polynesia,Wind,0.0,0.0,0.042
+South-eastern Asia,Bioenergy,0.288,0.7256,0.791
+South-eastern Asia,Coal,9.518,12.092,12.36
+South-eastern Asia,Geothermal,0.8246,1.986,1.953
+South-eastern Asia,Hydropower,12.261,31.437,21.438
+South-eastern Asia,Nuclear,0.0,2.4,10.79
+South-eastern Asia,Oil and gas,21.171599999999998,33.058,51.9665
+South-eastern Asia,Utility-scale solar,5.721428944444445,21.65376014014683,81.95570544701778
+South-eastern Asia,Wind,2.5184,82.3689,72.5179
+Southern Asia,Bioenergy,0.164,0.161,0.0
+Southern Asia,Coal,41.2115,58.43,46.355
+Southern Asia,Geothermal,0.0,0.0,0.0
+Southern Asia,Hydropower,41.713,70.172,122.77
+Southern Asia,Nuclear,11.257,13.357,25.415
+Southern Asia,Oil and gas,13.049,9.864,13.473
+Southern Asia,Utility-scale solar,99.15924047861536,48.783685774077234,49.16677366684894
+Southern Asia,Wind,26.452099999999998,9.872,17.3661
+Southern Europe,Bioenergy,0.165,0.0884,0.0
+Southern Europe,Coal,0.0,1.05,0.0
+Southern Europe,Geothermal,0.02,0.13,0.013
+Southern Europe,Hydropower,1.236,9.437,6.346
+Southern Europe,Nuclear,0.0,0.0,1.1
+Southern Europe,Oil and gas,2.6665,7.591600000000001,3.3695
+Southern Europe,Utility-scale solar,14.331589605640723,144.54666552900585,39.63972495214283
+Southern Europe,Wind,3.7849,116.99910000000001,36.7654
+Sub-Saharan Africa,Bioenergy,0.105,0.5625,0.2015
+Sub-Saharan Africa,Coal,2.785,5.57,8.06
+Sub-Saharan Africa,Geothermal,0.363,1.772,0.702
+Sub-Saharan Africa,Hydropower,7.903,35.706,4.307
+Sub-Saharan Africa,Nuclear,0.0,6.124,21.4
+Sub-Saharan Africa,Oil and gas,2.6696999999999997,17.264,18.434
+Sub-Saharan Africa,Utility-scale solar,8.410890702072539,51.23417755315678,89.38276515112261
+Sub-Saharan Africa,Wind,5.6665,30.124200000000002,48.802
+Western Asia,Bioenergy,0.1,0.405,0.213
+Western Asia,Coal,0.0,1.738,0.0
+Western Asia,Geothermal,0.0245,0.2494,0.09459999999999999
+Western Asia,Hydropower,1.557,2.728,0.642
+Western Asia,Nuclear,4.8,0.0,13.9
+Western Asia,Oil and gas,69.9815,63.645,9.6749
+Western Asia,Utility-scale solar,20.35645578571428,69.69899633333333,20.79181967099567
+Western Asia,Wind,2.571,34.6428,15.967799999999999
+Western Europe,Bioenergy,0.055,0.2885,0.869
+Western Europe,Coal,0.0,0.0,0.0
+Western Europe,Geothermal,0.008,0.005,0.012
+Western Europe,Hydropower,0.72,3.795,0.055
+Western Europe,Nuclear,0.0,6.6,6.6
+Western Europe,Oil and gas,2.5452,8.922404,8.315
+Western Europe,Utility-scale solar,0.989048832068245,11.335803416851059,1.8136038876185547
+Western Europe,Wind,3.9388,41.6186,18.895799999999998
 Afghanistan,Bioenergy,0.0,0.0,0.0
 Afghanistan,Coal,0.0,0.0,0.515
 Afghanistan,Geothermal,0.0,0.0,0.0

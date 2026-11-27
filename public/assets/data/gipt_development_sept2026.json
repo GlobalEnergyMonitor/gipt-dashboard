@@ -64,7 +64,135 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"BRICS",
+    "Country":"African Union",
+    "Source":"Bioenergy",
+    "Construction":0.258,
+    "Pre-construction":0.5625,
+    "Announced":0.3015,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Coal",
+    "Construction":2.785,
+    "Pre-construction":5.57,
+    "Announced":8.06,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Geothermal",
+    "Construction":0.363,
+    "Pre-construction":1.772,
+    "Announced":0.702,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Hydropower",
+    "Construction":8.203,
+    "Pre-construction":38.206,
+    "Announced":4.735,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Nuclear",
+    "Construction":4.8,
+    "Pre-construction":6.124,
+    "Announced":21.4,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Oil and gas",
+    "Construction":15.7657,
+    "Pre-construction":19.424,
+    "Announced":26.801,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Utility-scale solar",
+    "Construction":21.2878939192,
+    "Pre-construction":92.0447591979,
+    "Announced":124.436734888,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Wind",
+    "Construction":19.9845,
+    "Pre-construction":95.6367,
+    "Announced":50.684,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Bioenergy",
+    "Construction":3.0637,
+    "Pre-construction":2.5275,
+    "Announced":1.121,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Coal",
+    "Construction":246.676,
+    "Pre-construction":170.909,
+    "Announced":264.205,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.036,
+    "Announced":0.103,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Hydropower",
+    "Construction":273.436,
+    "Pre-construction":89.606,
+    "Announced":373.812,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Nuclear",
+    "Construction":56.858,
+    "Pre-construction":31.334,
+    "Announced":100.688,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Oil and gas",
+    "Construction":36.9923,
+    "Pre-construction":98.9981,
+    "Announced":66.9722,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Utility-scale solar",
+    "Construction":341.2019360335,
+    "Pre-construction":475.132144604,
+    "Announced":290.3706045714,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Wind",
+    "Construction":242.7396,
+    "Pre-construction":400.4191,
+    "Announced":438.2146,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"BRICS+",
     "Source":"Bioenergy",
     "Construction":3.2167,
     "Pre-construction":2.6075,
@@ -72,7 +200,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Coal",
     "Construction":252.596,
     "Pre-construction":176.429,
@@ -80,7 +208,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Geothermal",
     "Construction":0.855,
     "Pre-construction":1.385,
@@ -88,7 +216,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Hydropower",
     "Construction":279.957,
     "Pre-construction":109.542,
@@ -96,7 +224,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Nuclear",
     "Construction":62.715,
     "Pre-construction":37.691,
@@ -104,7 +232,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Oil and gas",
     "Construction":53.0503,
     "Pre-construction":111.3331,
@@ -112,7 +240,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Utility-scale solar",
     "Construction":355.4633977328,
     "Pre-construction":496.3190177215,
@@ -120,7 +248,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Wind",
     "Construction":256.8066,
     "Pre-construction":435.4381,
@@ -192,7 +320,71 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (excluding EU27)",
+    "Source":"Bioenergy",
+    "Construction":0.675,
+    "Pre-construction":1.4926,
+    "Announced":0.366,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":1.75,
+    "Announced":3.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Geothermal",
+    "Construction":0.2723,
+    "Pre-construction":2.024,
+    "Announced":2.662,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Hydropower",
+    "Construction":0.41,
+    "Pre-construction":50.191,
+    "Announced":13.9,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Nuclear",
+    "Construction":11.0605,
+    "Pre-construction":19.426,
+    "Announced":40.452,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Oil and gas",
+    "Construction":59.629,
+    "Pre-construction":259.356354,
+    "Announced":137.5128,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Utility-scale solar",
+    "Construction":27.4238859156,
+    "Pre-construction":126.6576151152,
+    "Announced":41.0279533667,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Wind",
+    "Construction":31.5034,
+    "Pre-construction":206.6605,
+    "Announced":91.7937,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"G7 (including EU27)",
     "Source":"Bioenergy",
     "Construction":1.2684,
     "Pre-construction":1.9036,
@@ -200,7 +392,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Coal",
     "Construction":0.1,
     "Pre-construction":1.75,
@@ -208,7 +400,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Geothermal",
     "Construction":0.2983,
     "Pre-construction":2.1605,
@@ -216,7 +408,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Hydropower",
     "Construction":1.877,
     "Pre-construction":64.734,
@@ -224,7 +416,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Nuclear",
     "Construction":14.0615,
     "Pre-construction":36.84,
@@ -232,7 +424,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Oil and gas",
     "Construction":72.4417,
     "Pre-construction":274.928154,
@@ -240,7 +432,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Utility-scale solar",
     "Construction":44.0241261438,
     "Pre-construction":286.8497617908,
@@ -248,7 +440,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Wind",
     "Construction":39.1825,
     "Pre-construction":487.7035,
@@ -384,7 +576,263 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"African Union",
+    "Country":"Least developed countries (LDC)",
+    "Source":"Bioenergy",
+    "Construction":0.09,
+    "Pre-construction":0.326,
+    "Announced":0.078,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Coal",
+    "Construction":1.935,
+    "Pre-construction":5.035,
+    "Announced":8.58,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Geothermal",
+    "Construction":0.1,
+    "Pre-construction":0.35,
+    "Announced":0.301,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Hydropower",
+    "Construction":15.106,
+    "Pre-construction":51.369,
+    "Announced":23.961,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Nuclear",
+    "Construction":2.4,
+    "Pre-construction":0.0,
+    "Announced":18.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Oil and gas",
+    "Construction":6.562,
+    "Pre-construction":10.045,
+    "Announced":17.167,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Utility-scale solar",
+    "Construction":1.9622088081,
+    "Pre-construction":29.3530675403,
+    "Announced":65.5931581975,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Wind",
+    "Construction":0.513,
+    "Pre-construction":24.6742,
+    "Announced":49.018,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Bioenergy",
+    "Construction":0.29,
+    "Pre-construction":0.183,
+    "Announced":0.2355,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Coal",
+    "Construction":3.625,
+    "Pre-construction":12.625,
+    "Announced":14.95,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Geothermal",
+    "Construction":0.17,
+    "Pre-construction":0.33,
+    "Announced":0.034,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Hydropower",
+    "Construction":16.639,
+    "Pre-construction":44.239,
+    "Announced":19.162,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Nuclear",
+    "Construction":0.11,
+    "Pre-construction":3.2,
+    "Announced":25.31,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Oil and gas",
+    "Construction":9.6575,
+    "Pre-construction":11.446,
+    "Announced":4.772,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Utility-scale solar",
+    "Construction":3.5585169075,
+    "Pre-construction":12.7059449274,
+    "Announced":33.7026363127,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Wind",
+    "Construction":1.008,
+    "Pre-construction":6.0921,
+    "Announced":54.163,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Bioenergy",
+    "Construction":0.093,
+    "Pre-construction":0.055,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Geothermal",
+    "Construction":0.13,
+    "Pre-construction":0.017,
+    "Announced":0.09,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Hydropower",
+    "Construction":0.204,
+    "Pre-construction":1.023,
+    "Announced":0.068,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Oil and gas",
+    "Construction":2.91,
+    "Pre-construction":1.843,
+    "Announced":1.245,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Utility-scale solar",
+    "Construction":0.5552026909,
+    "Pre-construction":3.65172861,
+    "Announced":3.6544782467,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Wind",
+    "Construction":0.233,
+    "Pre-construction":0.0902,
+    "Announced":1.159,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Bioenergy",
+    "Construction":2.3522,
+    "Pre-construction":2.4501,
+    "Announced":1.4545,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Coal",
+    "Construction":56.0295,
+    "Pre-construction":87.367,
+    "Announced":76.747,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Geothermal",
+    "Construction":1.5066,
+    "Pre-construction":3.958,
+    "Announced":3.041,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Hydropower",
+    "Construction":71.184,
+    "Pre-construction":176.204,
+    "Announced":179.7,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Nuclear",
+    "Construction":23.012,
+    "Pre-construction":41.977,
+    "Announced":84.826,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Oil and gas",
+    "Construction":140.0341,
+    "Pre-construction":159.5026,
+    "Announced":135.3695,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Utility-scale solar",
+    "Construction":156.0511789845,
+    "Pre-construction":361.450862186,
+    "Announced":340.2610659154,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Wind",
+    "Construction":55.6275,
+    "Pre-construction":274.5909,
+    "Announced":491.9501,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Africa",
     "Source":"Bioenergy",
     "Construction":0.258,
     "Pre-construction":0.5625,
@@ -392,7 +840,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Coal",
     "Construction":2.785,
     "Pre-construction":5.57,
@@ -400,7 +848,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Geothermal",
     "Construction":0.363,
     "Pre-construction":1.772,
@@ -408,7 +856,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Hydropower",
     "Construction":8.203,
     "Pre-construction":38.206,
@@ -416,7 +864,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Nuclear",
     "Construction":4.8,
     "Pre-construction":6.124,
@@ -424,7 +872,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Oil and gas",
     "Construction":15.7657,
     "Pre-construction":19.424,
@@ -432,7 +880,7 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Utility-scale solar",
     "Construction":21.2878939192,
     "Pre-construction":92.0447591979,
@@ -440,11 +888,1355 @@
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Wind",
     "Construction":19.9845,
     "Pre-construction":95.6367,
-    "Announced":50.684,
+    "Announced":50.884,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Bioenergy",
+    "Construction":1.2462,
+    "Pre-construction":0.9566,
+    "Announced":0.116,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":1.25,
+    "Announced":3.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Geothermal",
+    "Construction":0.561,
+    "Pre-construction":2.171,
+    "Announced":2.9445,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Hydropower",
+    "Construction":3.171,
+    "Pre-construction":62.166,
+    "Announced":31.77,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Nuclear",
+    "Construction":2.9015,
+    "Pre-construction":11.516,
+    "Announced":30.482,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Oil and gas",
+    "Construction":66.4711,
+    "Pre-construction":248.63325,
+    "Announced":143.7442,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Utility-scale solar",
+    "Construction":34.3555614409,
+    "Pre-construction":258.3551995823,
+    "Announced":91.8537841145,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Wind",
+    "Construction":22.0491,
+    "Pre-construction":117.2466,
+    "Announced":314.2078,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Bioenergy",
+    "Construction":3.0615,
+    "Pre-construction":3.5761,
+    "Announced":2.674,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Coal",
+    "Construction":255.4405,
+    "Pre-construction":194.249,
+    "Announced":283.278,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Geothermal",
+    "Construction":0.9084,
+    "Pre-construction":2.2989,
+    "Announced":2.0776,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Hydropower",
+    "Construction":309.348,
+    "Pre-construction":171.384,
+    "Announced":421.646,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Nuclear",
+    "Construction":71.304,
+    "Pre-construction":36.175,
+    "Announced":115.877,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Oil and gas",
+    "Construction":153.6648,
+    "Pre-construction":202.8434,
+    "Announced":146.7657,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Utility-scale solar",
+    "Construction":363.4336460151,
+    "Pre-construction":453.107580564,
+    "Announced":395.9769362755,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Wind",
+    "Construction":249.3768,
+    "Pre-construction":551.912,
+    "Announced":368.5856,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Bioenergy",
+    "Construction":1.4934,
+    "Pre-construction":1.1766,
+    "Announced":1.032,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Coal",
+    "Construction":2.075,
+    "Pre-construction":2.505,
+    "Announced":3.887,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Geothermal",
+    "Construction":0.081,
+    "Pre-construction":0.1465,
+    "Announced":0.158,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Hydropower",
+    "Construction":2.889,
+    "Pre-construction":34.985,
+    "Announced":11.128,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Nuclear",
+    "Construction":11.881,
+    "Pre-construction":38.318,
+    "Announced":45.691,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Oil and gas",
+    "Construction":25.3595,
+    "Pre-construction":51.803404,
+    "Announced":27.137,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Utility-scale solar",
+    "Construction":21.0031163189,
+    "Pre-construction":211.2759866545,
+    "Announced":56.6662931428,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Wind",
+    "Construction":21.0257,
+    "Pre-construction":441.3028,
+    "Announced":135.8154,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Bioenergy",
+    "Construction":0.0,
+    "Pre-construction":0.055,
+    "Announced":0.151,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.945,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Geothermal",
+    "Construction":0.15,
+    "Pre-construction":0.067,
+    "Announced":0.131,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Hydropower",
+    "Construction":2.25,
+    "Pre-construction":12.783,
+    "Announced":1.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Oil and gas",
+    "Construction":0.835,
+    "Pre-construction":1.2772,
+    "Announced":5.3921,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Utility-scale solar",
+    "Construction":3.6889799145,
+    "Pre-construction":56.825842385,
+    "Announced":62.9637735667,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Wind",
+    "Construction":1.859,
+    "Pre-construction":93.7276,
+    "Announced":168.48,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Bioenergy",
+    "Construction":0.0,
+    "Pre-construction":0.055,
+    "Announced":0.151,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.945,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Geothermal",
+    "Construction":0.15,
+    "Pre-construction":0.067,
+    "Announced":0.101,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Hydropower",
+    "Construction":2.25,
+    "Pre-construction":11.925,
+    "Announced":1.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Oil and gas",
+    "Construction":0.835,
+    "Pre-construction":1.2112,
+    "Announced":5.3921,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Utility-scale solar",
+    "Construction":3.6548069643,
+    "Pre-construction":56.7464452662,
+    "Announced":62.7433121299,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Wind",
+    "Construction":1.859,
+    "Pre-construction":93.7276,
+    "Announced":168.438,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Bioenergy",
+    "Construction":0.05,
+    "Pre-construction":0.0,
+    "Announced":0.202,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Coal",
+    "Construction":0.14,
+    "Pre-construction":6.0,
+    "Announced":4.805,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Hydropower",
+    "Construction":5.045,
+    "Pre-construction":4.817,
+    "Announced":4.614,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Nuclear",
+    "Construction":0.11,
+    "Pre-construction":3.2,
+    "Announced":6.11,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Oil and gas",
+    "Construction":9.5075,
+    "Pre-construction":6.315,
+    "Announced":3.16,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Utility-scale solar",
+    "Construction":0.757,
+    "Pre-construction":1.9897903226,
+    "Announced":18.7596235484,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Wind",
+    "Construction":0.097,
+    "Pre-construction":2.19,
+    "Announced":42.962,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Bioenergy",
+    "Construction":2.4595,
+    "Pre-construction":2.2845,
+    "Announced":1.468,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Coal",
+    "Construction":204.571,
+    "Pre-construction":115.989,
+    "Announced":219.758,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Geothermal",
+    "Construction":0.0593,
+    "Pre-construction":0.0635,
+    "Announced":0.03,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Hydropower",
+    "Construction":248.772,
+    "Pre-construction":62.23,
+    "Announced":272.182,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Nuclear",
+    "Construction":55.137,
+    "Pre-construction":17.218,
+    "Announced":59.662,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Oil and gas",
+    "Construction":39.9552,
+    "Pre-construction":89.9614,
+    "Announced":68.4913,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Utility-scale solar",
+    "Construction":237.4395208064,
+    "Pre-construction":310.9813479938,
+    "Announced":225.3030139423,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Wind",
+    "Construction":217.7383,
+    "Pre-construction":422.8383,
+    "Announced":219.7718,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Bioenergy",
+    "Construction":0.4134,
+    "Pre-construction":0.1765,
+    "Announced":0.01,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Coal",
+    "Construction":2.075,
+    "Pre-construction":1.455,
+    "Announced":3.887,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Geothermal",
+    "Construction":0.006,
+    "Pre-construction":0.0065,
+    "Announced":0.133,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Hydropower",
+    "Construction":0.84,
+    "Pre-construction":8.717,
+    "Announced":3.682,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Nuclear",
+    "Construction":8.441,
+    "Pre-construction":27.108,
+    "Announced":28.681,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Oil and gas",
+    "Construction":16.8476,
+    "Pre-construction":19.9471,
+    "Announced":8.8,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Utility-scale solar",
+    "Construction":1.9824557801,
+    "Pre-construction":5.6401174864,
+    "Announced":3.4135917413,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Wind",
+    "Construction":2.3132,
+    "Pre-construction":14.1269,
+    "Announced":12.4416,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Bioenergy",
+    "Construction":1.1812,
+    "Pre-construction":0.6226,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Geothermal",
+    "Construction":0.354,
+    "Pre-construction":0.167,
+    "Announced":0.2945,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Hydropower",
+    "Construction":3.171,
+    "Pre-construction":22.018,
+    "Announced":19.847,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Nuclear",
+    "Construction":1.405,
+    "Pre-construction":0.0,
+    "Announced":1.2,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Oil and gas",
+    "Construction":13.3693,
+    "Pre-construction":18.0104,
+    "Announced":29.7546,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Utility-scale solar",
+    "Construction":11.1953197749,
+    "Pre-construction":175.0009393453,
+    "Announced":54.0461124525,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Wind",
+    "Construction":3.9998,
+    "Pre-construction":46.8438,
+    "Announced":293.747,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Bioenergy",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.03,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Hydropower",
+    "Construction":0.0,
+    "Pre-construction":0.858,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Oil and gas",
+    "Construction":0.0,
+    "Pre-construction":0.066,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Utility-scale solar",
+    "Construction":0.0,
+    "Pre-construction":0.0173205364,
+    "Announced":0.0622359962,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Bioenergy",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Hydropower",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Oil and gas",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Utility-scale solar",
+    "Construction":0.0070218391,
+    "Pre-construction":0.0620765824,
+    "Announced":0.1582254406,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Bioenergy",
+    "Construction":0.153,
+    "Pre-construction":0.0,
+    "Announced":0.1,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Hydropower",
+    "Construction":0.3,
+    "Pre-construction":2.5,
+    "Announced":0.428,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Nuclear",
+    "Construction":4.8,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Oil and gas",
+    "Construction":13.096,
+    "Pre-construction":2.16,
+    "Announced":8.367,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Utility-scale solar",
+    "Construction":12.8770032171,
+    "Pre-construction":40.8105816447,
+    "Announced":35.0539697368,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Wind",
+    "Construction":14.318,
+    "Pre-construction":65.5125,
+    "Announced":2.082,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Bioenergy",
+    "Construction":0.065,
+    "Pre-construction":0.334,
+    "Announced":0.116,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":1.25,
+    "Announced":3.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Geothermal",
+    "Construction":0.207,
+    "Pre-construction":2.004,
+    "Announced":2.65,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Hydropower",
+    "Construction":0.0,
+    "Pre-construction":40.148,
+    "Announced":11.923,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Nuclear",
+    "Construction":1.4965,
+    "Pre-construction":11.516,
+    "Announced":29.282,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Oil and gas",
+    "Construction":53.1018,
+    "Pre-construction":230.62285,
+    "Announced":113.9896,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Utility-scale solar",
+    "Construction":23.1602416661,
+    "Pre-construction":83.3542602369,
+    "Announced":37.807671662,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Wind",
+    "Construction":18.0493,
+    "Pre-construction":70.4028,
+    "Announced":20.4608,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Bioenergy",
+    "Construction":0.86,
+    "Pre-construction":0.6232,
+    "Announced":0.153,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Geothermal",
+    "Construction":0.047,
+    "Pre-construction":0.005,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Hydropower",
+    "Construction":0.093,
+    "Pre-construction":13.036,
+    "Announced":1.045,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Nuclear",
+    "Construction":3.44,
+    "Pre-construction":4.61,
+    "Announced":9.31,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Oil and gas",
+    "Construction":3.3002,
+    "Pre-construction":15.3423,
+    "Announced":6.6525,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Utility-scale solar",
+    "Construction":3.7000221011,
+    "Pre-construction":49.7534002222,
+    "Announced":11.7993725617,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Wind",
+    "Construction":10.9888,
+    "Pre-construction":268.5582,
+    "Announced":67.7126,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Bioenergy",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Hydropower",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Oil and gas",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Utility-scale solar",
+    "Construction":0.0271511111,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.042,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Bioenergy",
+    "Construction":0.288,
+    "Pre-construction":0.7256,
+    "Announced":0.791,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Coal",
+    "Construction":9.518,
+    "Pre-construction":12.092,
+    "Announced":12.36,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Geothermal",
+    "Construction":0.8246,
+    "Pre-construction":1.986,
+    "Announced":1.953,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Hydropower",
+    "Construction":12.261,
+    "Pre-construction":31.437,
+    "Announced":21.438,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":2.4,
+    "Announced":10.79,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Oil and gas",
+    "Construction":21.1716,
+    "Pre-construction":33.058,
+    "Announced":51.9665,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Utility-scale solar",
+    "Construction":5.7214289444,
+    "Pre-construction":21.6537601401,
+    "Announced":81.955705447,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Wind",
+    "Construction":2.5184,
+    "Pre-construction":82.3689,
+    "Announced":72.5179,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Bioenergy",
+    "Construction":0.164,
+    "Pre-construction":0.161,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Coal",
+    "Construction":41.2115,
+    "Pre-construction":58.43,
+    "Announced":46.355,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Hydropower",
+    "Construction":41.713,
+    "Pre-construction":70.172,
+    "Announced":122.77,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Nuclear",
+    "Construction":11.257,
+    "Pre-construction":13.357,
+    "Announced":25.415,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Oil and gas",
+    "Construction":13.049,
+    "Pre-construction":9.864,
+    "Announced":13.473,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Utility-scale solar",
+    "Construction":99.1592404786,
+    "Pre-construction":48.7836857741,
+    "Announced":49.1667736668,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Wind",
+    "Construction":26.4521,
+    "Pre-construction":9.872,
+    "Announced":17.3661,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Bioenergy",
+    "Construction":0.165,
+    "Pre-construction":0.0884,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":1.05,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Geothermal",
+    "Construction":0.02,
+    "Pre-construction":0.13,
+    "Announced":0.013,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Hydropower",
+    "Construction":1.236,
+    "Pre-construction":9.437,
+    "Announced":6.346,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":1.1,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Oil and gas",
+    "Construction":2.6665,
+    "Pre-construction":7.5916,
+    "Announced":3.3695,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Utility-scale solar",
+    "Construction":14.3315896056,
+    "Pre-construction":144.546665529,
+    "Announced":39.6397249521,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Wind",
+    "Construction":3.7849,
+    "Pre-construction":116.9991,
+    "Announced":36.7654,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Bioenergy",
+    "Construction":0.105,
+    "Pre-construction":0.5625,
+    "Announced":0.2015,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Coal",
+    "Construction":2.785,
+    "Pre-construction":5.57,
+    "Announced":8.06,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Geothermal",
+    "Construction":0.363,
+    "Pre-construction":1.772,
+    "Announced":0.702,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Hydropower",
+    "Construction":7.903,
+    "Pre-construction":35.706,
+    "Announced":4.307,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":6.124,
+    "Announced":21.4,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Oil and gas",
+    "Construction":2.6697,
+    "Pre-construction":17.264,
+    "Announced":18.434,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Utility-scale solar",
+    "Construction":8.4108907021,
+    "Pre-construction":51.2341775532,
+    "Announced":89.3827651511,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Wind",
+    "Construction":5.6665,
+    "Pre-construction":30.1242,
+    "Announced":48.802,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Bioenergy",
+    "Construction":0.1,
+    "Pre-construction":0.405,
+    "Announced":0.213,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":1.738,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Geothermal",
+    "Construction":0.0245,
+    "Pre-construction":0.2494,
+    "Announced":0.0946,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Hydropower",
+    "Construction":1.557,
+    "Pre-construction":2.728,
+    "Announced":0.642,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Nuclear",
+    "Construction":4.8,
+    "Pre-construction":0.0,
+    "Announced":13.9,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Oil and gas",
+    "Construction":69.9815,
+    "Pre-construction":63.645,
+    "Announced":9.6749,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Utility-scale solar",
+    "Construction":20.3564557857,
+    "Pre-construction":69.6989963333,
+    "Announced":20.791819671,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Wind",
+    "Construction":2.571,
+    "Pre-construction":34.6428,
+    "Announced":15.9678,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Bioenergy",
+    "Construction":0.055,
+    "Pre-construction":0.2885,
+    "Announced":0.869,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Geothermal",
+    "Construction":0.008,
+    "Pre-construction":0.005,
+    "Announced":0.012,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Hydropower",
+    "Construction":0.72,
+    "Pre-construction":3.795,
+    "Announced":0.055,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":6.6,
+    "Announced":6.6,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Oil and gas",
+    "Construction":2.5452,
+    "Pre-construction":8.922404,
+    "Announced":8.315,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Utility-scale solar",
+    "Construction":0.9890488321,
+    "Pre-construction":11.3358034169,
+    "Announced":1.8136038876,
+    "Toggle sub technologies":"Wind combined; hydro combined"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Wind",
+    "Construction":3.9388,
+    "Pre-construction":41.6186,
+    "Announced":18.8958,
     "Toggle sub technologies":"Wind combined; hydro combined"
   },
   {
@@ -13648,7 +15440,167 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"BRICS",
+    "Country":"African Union",
+    "Source":"Bioenergy",
+    "Construction":0.258,
+    "Pre-construction":0.5625,
+    "Announced":0.3015,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Coal",
+    "Construction":2.785,
+    "Pre-construction":5.57,
+    "Announced":8.06,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Geothermal",
+    "Construction":0.363,
+    "Pre-construction":1.772,
+    "Announced":0.702,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Pumped hydro",
+    "Construction":0.3,
+    "Pre-construction":4.0,
+    "Announced":0.3,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Non-pumped hydro",
+    "Construction":6.971,
+    "Pre-construction":27.61,
+    "Announced":1.916,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Nuclear",
+    "Construction":4.8,
+    "Pre-construction":6.124,
+    "Announced":21.4,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Oil and gas",
+    "Construction":15.7657,
+    "Pre-construction":19.424,
+    "Announced":26.801,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Utility-scale solar",
+    "Construction":21.2878939192,
+    "Pre-construction":92.0447591979,
+    "Announced":124.436734888,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Onshore wind",
+    "Construction":9.7645,
+    "Pre-construction":65.3517,
+    "Announced":5.912,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"African Union",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.35,
+    "Announced":2.36,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Bioenergy",
+    "Construction":3.0637,
+    "Pre-construction":2.5275,
+    "Announced":1.121,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Coal",
+    "Construction":246.676,
+    "Pre-construction":170.909,
+    "Announced":264.205,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.036,
+    "Announced":0.103,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Pumped hydro",
+    "Construction":181.141,
+    "Pre-construction":54.58,
+    "Announced":317.494,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Non-pumped hydro",
+    "Construction":92.102,
+    "Pre-construction":26.885,
+    "Announced":53.889,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Nuclear",
+    "Construction":56.858,
+    "Pre-construction":31.334,
+    "Announced":100.688,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Oil and gas",
+    "Construction":36.9923,
+    "Pre-construction":98.9981,
+    "Announced":66.9722,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Utility-scale solar",
+    "Construction":341.2019360335,
+    "Pre-construction":475.132144604,
+    "Announced":290.3706045714,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Onshore wind",
+    "Construction":216.1336,
+    "Pre-construction":354.8216,
+    "Announced":176.3285,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Source":"Offshore wind",
+    "Construction":25.9395,
+    "Pre-construction":43.657,
+    "Announced":260.943,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"BRICS+",
     "Source":"Bioenergy",
     "Construction":3.2167,
     "Pre-construction":2.6075,
@@ -13656,7 +15608,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Coal",
     "Construction":252.596,
     "Pre-construction":176.429,
@@ -13664,7 +15616,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Geothermal",
     "Construction":0.855,
     "Pre-construction":1.385,
@@ -13672,7 +15624,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Pumped hydro",
     "Construction":182.691,
     "Pre-construction":58.58,
@@ -13680,7 +15632,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Non-pumped hydro",
     "Construction":97.073,
     "Pre-construction":42.295,
@@ -13688,7 +15640,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Nuclear",
     "Construction":62.715,
     "Pre-construction":37.691,
@@ -13696,7 +15648,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Oil and gas",
     "Construction":53.0503,
     "Pre-construction":111.3331,
@@ -13704,7 +15656,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Utility-scale solar",
     "Construction":355.4633977328,
     "Pre-construction":496.3190177215,
@@ -13712,7 +15664,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Onshore wind",
     "Construction":219.9806,
     "Pre-construction":388.5716,
@@ -13720,7 +15672,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Source":"Offshore wind",
     "Construction":25.9395,
     "Pre-construction":43.657,
@@ -13808,7 +15760,87 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (excluding EU27)",
+    "Source":"Bioenergy",
+    "Construction":0.675,
+    "Pre-construction":1.4926,
+    "Announced":0.366,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":1.75,
+    "Announced":3.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Geothermal",
+    "Construction":0.2723,
+    "Pre-construction":2.024,
+    "Announced":2.662,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Pumped hydro",
+    "Construction":0.41,
+    "Pre-construction":46.694,
+    "Announced":13.815,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Non-pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":3.497,
+    "Announced":0.085,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Nuclear",
+    "Construction":11.0605,
+    "Pre-construction":19.426,
+    "Announced":40.452,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Oil and gas",
+    "Construction":59.629,
+    "Pre-construction":259.356354,
+    "Announced":137.5128,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Utility-scale solar",
+    "Construction":27.4238859156,
+    "Pre-construction":126.6576151152,
+    "Announced":41.0279533667,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Onshore wind",
+    "Construction":14.7674,
+    "Pre-construction":64.0696,
+    "Announced":20.5317,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Source":"Offshore wind",
+    "Construction":16.736,
+    "Pre-construction":142.5514,
+    "Announced":71.262,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"G7 (including EU27)",
     "Source":"Bioenergy",
     "Construction":1.2684,
     "Pre-construction":1.9036,
@@ -13816,7 +15848,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Coal",
     "Construction":0.1,
     "Pre-construction":1.75,
@@ -13824,7 +15856,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Geothermal",
     "Construction":0.2983,
     "Pre-construction":2.1605,
@@ -13832,7 +15864,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Pumped hydro",
     "Construction":1.65,
     "Pre-construction":58.97,
@@ -13840,7 +15872,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Non-pumped hydro",
     "Construction":0.227,
     "Pre-construction":4.924,
@@ -13848,7 +15880,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Nuclear",
     "Construction":14.0615,
     "Pre-construction":36.84,
@@ -13856,7 +15888,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Oil and gas",
     "Construction":72.4417,
     "Pre-construction":274.928154,
@@ -13864,7 +15896,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Utility-scale solar",
     "Construction":44.0241261438,
     "Pre-construction":286.8497617908,
@@ -13872,7 +15904,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Onshore wind",
     "Construction":21.2465,
     "Pre-construction":150.0696,
@@ -13880,7 +15912,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Source":"Offshore wind",
     "Construction":17.936,
     "Pre-construction":337.5944,
@@ -14048,7 +16080,327 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"African Union",
+    "Country":"Least developed countries (LDC)",
+    "Source":"Bioenergy",
+    "Construction":0.09,
+    "Pre-construction":0.326,
+    "Announced":0.078,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Coal",
+    "Construction":1.935,
+    "Pre-construction":5.035,
+    "Announced":8.58,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Geothermal",
+    "Construction":0.1,
+    "Pre-construction":0.35,
+    "Announced":0.301,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":2.052,
+    "Announced":1.295,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Non-pumped hydro",
+    "Construction":14.826,
+    "Pre-construction":45.267,
+    "Announced":20.771,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Nuclear",
+    "Construction":2.4,
+    "Pre-construction":0.0,
+    "Announced":18.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Oil and gas",
+    "Construction":6.562,
+    "Pre-construction":10.045,
+    "Announced":17.167,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Utility-scale solar",
+    "Construction":1.9622088081,
+    "Pre-construction":29.3530675403,
+    "Announced":65.5931581975,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Onshore wind",
+    "Construction":0.513,
+    "Pre-construction":6.2942,
+    "Announced":7.331,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.35,
+    "Announced":0.95,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Bioenergy",
+    "Construction":0.29,
+    "Pre-construction":0.183,
+    "Announced":0.2355,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Coal",
+    "Construction":3.625,
+    "Pre-construction":12.625,
+    "Announced":14.95,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Geothermal",
+    "Construction":0.17,
+    "Pre-construction":0.33,
+    "Announced":0.034,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":3.505,
+    "Announced":1.895,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Non-pumped hydro",
+    "Construction":16.064,
+    "Pre-construction":36.599,
+    "Announced":12.25,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Nuclear",
+    "Construction":0.11,
+    "Pre-construction":3.2,
+    "Announced":25.31,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Oil and gas",
+    "Construction":9.6575,
+    "Pre-construction":11.446,
+    "Announced":4.772,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Utility-scale solar",
+    "Construction":3.5585169075,
+    "Pre-construction":12.7059449274,
+    "Announced":33.7026363127,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Onshore wind",
+    "Construction":1.008,
+    "Pre-construction":6.0921,
+    "Announced":52.123,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":2.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Bioenergy",
+    "Construction":0.093,
+    "Pre-construction":0.055,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Geothermal",
+    "Construction":0.13,
+    "Pre-construction":0.017,
+    "Announced":0.09,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Non-pumped hydro",
+    "Construction":0.204,
+    "Pre-construction":1.023,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Oil and gas",
+    "Construction":2.91,
+    "Pre-construction":1.843,
+    "Announced":1.245,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Utility-scale solar",
+    "Construction":0.5552026909,
+    "Pre-construction":3.65172861,
+    "Announced":3.6544782467,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Onshore wind",
+    "Construction":0.233,
+    "Pre-construction":0.0902,
+    "Announced":1.059,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.1,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Bioenergy",
+    "Construction":2.3522,
+    "Pre-construction":2.4501,
+    "Announced":1.4545,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Coal",
+    "Construction":56.0295,
+    "Pre-construction":87.367,
+    "Announced":76.747,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Geothermal",
+    "Construction":1.5066,
+    "Pre-construction":3.958,
+    "Announced":3.041,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Pumped hydro",
+    "Construction":15.96,
+    "Pre-construction":30.237,
+    "Announced":93.828,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Non-pumped hydro",
+    "Construction":53.45,
+    "Pre-construction":124.363,
+    "Announced":71.883,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Nuclear",
+    "Construction":23.012,
+    "Pre-construction":41.977,
+    "Announced":84.826,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Oil and gas",
+    "Construction":140.0341,
+    "Pre-construction":159.5026,
+    "Announced":135.3695,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Utility-scale solar",
+    "Construction":156.0511789845,
+    "Pre-construction":361.450862186,
+    "Announced":340.2610659154,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Onshore wind",
+    "Construction":44.46,
+    "Pre-construction":173.3074,
+    "Announced":122.6331,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Source":"Offshore wind",
+    "Construction":0.251,
+    "Pre-construction":61.4613,
+    "Announced":311.527,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Africa",
     "Source":"Bioenergy",
     "Construction":0.258,
     "Pre-construction":0.5625,
@@ -14056,7 +16408,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Coal",
     "Construction":2.785,
     "Pre-construction":5.57,
@@ -14064,7 +16416,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Geothermal",
     "Construction":0.363,
     "Pre-construction":1.772,
@@ -14072,7 +16424,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Pumped hydro",
     "Construction":0.3,
     "Pre-construction":4.0,
@@ -14080,7 +16432,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Non-pumped hydro",
     "Construction":6.971,
     "Pre-construction":27.61,
@@ -14088,7 +16440,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Nuclear",
     "Construction":4.8,
     "Pre-construction":6.124,
@@ -14096,7 +16448,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Oil and gas",
     "Construction":15.7657,
     "Pre-construction":19.424,
@@ -14104,7 +16456,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Utility-scale solar",
     "Construction":21.2878939192,
     "Pre-construction":92.0447591979,
@@ -14112,7 +16464,7 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Onshore wind",
     "Construction":9.7645,
     "Pre-construction":65.3517,
@@ -14120,11 +16472,1691 @@
     "Toggle sub technologies":"Split wind"
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Source":"Offshore wind",
     "Construction":0.0,
     "Pre-construction":0.35,
-    "Announced":2.36,
+    "Announced":2.56,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Bioenergy",
+    "Construction":1.2462,
+    "Pre-construction":0.9566,
+    "Announced":0.116,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":1.25,
+    "Announced":3.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Geothermal",
+    "Construction":0.561,
+    "Pre-construction":2.171,
+    "Announced":2.9445,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":36.574,
+    "Announced":12.005,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Non-pumped hydro",
+    "Construction":3.078,
+    "Pre-construction":17.27,
+    "Announced":16.507,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Nuclear",
+    "Construction":2.9015,
+    "Pre-construction":11.516,
+    "Announced":30.482,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Oil and gas",
+    "Construction":66.4711,
+    "Pre-construction":248.63325,
+    "Announced":143.7442,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Utility-scale solar",
+    "Construction":34.3555614409,
+    "Pre-construction":258.3551995823,
+    "Announced":91.8537841145,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Onshore wind",
+    "Construction":16.1541,
+    "Pre-construction":81.0408,
+    "Announced":48.6708,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Americas",
+    "Source":"Offshore wind",
+    "Construction":5.895,
+    "Pre-construction":35.7458,
+    "Announced":260.924,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Bioenergy",
+    "Construction":3.0615,
+    "Pre-construction":3.5761,
+    "Announced":2.674,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Coal",
+    "Construction":255.4405,
+    "Pre-construction":194.249,
+    "Announced":283.278,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Geothermal",
+    "Construction":0.9084,
+    "Pre-construction":2.2989,
+    "Announced":2.0776,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Pumped hydro",
+    "Construction":184.027,
+    "Pre-construction":69.312,
+    "Announced":330.707,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Non-pumped hydro",
+    "Construction":124.349,
+    "Pre-construction":93.225,
+    "Announced":82.199,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Nuclear",
+    "Construction":71.304,
+    "Pre-construction":36.175,
+    "Announced":115.877,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Oil and gas",
+    "Construction":153.6648,
+    "Pre-construction":202.8434,
+    "Announced":146.7657,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Utility-scale solar",
+    "Construction":363.4336460151,
+    "Pre-construction":453.107580564,
+    "Announced":395.9769362755,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Onshore wind",
+    "Construction":218.2783,
+    "Pre-construction":404.0655,
+    "Announced":238.7107,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Asia",
+    "Source":"Offshore wind",
+    "Construction":30.402,
+    "Pre-construction":137.8578,
+    "Announced":117.06,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Bioenergy",
+    "Construction":1.4934,
+    "Pre-construction":1.1766,
+    "Announced":1.032,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Coal",
+    "Construction":2.075,
+    "Pre-construction":2.505,
+    "Announced":3.887,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Geothermal",
+    "Construction":0.081,
+    "Pre-construction":0.1465,
+    "Announced":0.158,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Pumped hydro",
+    "Construction":2.41,
+    "Pre-construction":27.579,
+    "Announced":7.631,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Non-pumped hydro",
+    "Construction":0.479,
+    "Pre-construction":6.146,
+    "Announced":3.208,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Nuclear",
+    "Construction":11.881,
+    "Pre-construction":38.318,
+    "Announced":45.691,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Oil and gas",
+    "Construction":25.3595,
+    "Pre-construction":51.803404,
+    "Announced":27.137,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Utility-scale solar",
+    "Construction":21.0031163189,
+    "Pre-construction":211.2759866545,
+    "Announced":56.6662931428,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Onshore wind",
+    "Construction":10.2217,
+    "Pre-construction":125.2874,
+    "Announced":40.5381,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Europe",
+    "Source":"Offshore wind",
+    "Construction":10.804,
+    "Pre-construction":316.0154,
+    "Announced":95.0472,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Bioenergy",
+    "Construction":0.0,
+    "Pre-construction":0.055,
+    "Announced":0.151,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.945,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Geothermal",
+    "Construction":0.15,
+    "Pre-construction":0.067,
+    "Announced":0.131,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Pumped hydro",
+    "Construction":2.25,
+    "Pre-construction":11.735,
+    "Announced":1.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Non-pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":1.048,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Oil and gas",
+    "Construction":0.835,
+    "Pre-construction":1.2772,
+    "Announced":5.3921,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Utility-scale solar",
+    "Construction":3.6889799145,
+    "Pre-construction":56.825842385,
+    "Announced":62.9637735667,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Onshore wind",
+    "Construction":1.859,
+    "Pre-construction":82.4276,
+    "Announced":106.155,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Oceania",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":11.3,
+    "Announced":60.925,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Bioenergy",
+    "Construction":0.0,
+    "Pre-construction":0.055,
+    "Announced":0.151,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.945,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Geothermal",
+    "Construction":0.15,
+    "Pre-construction":0.067,
+    "Announced":0.101,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Pumped hydro",
+    "Construction":2.25,
+    "Pre-construction":11.735,
+    "Announced":1.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Non-pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":0.19,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Oil and gas",
+    "Construction":0.835,
+    "Pre-construction":1.2112,
+    "Announced":5.3921,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Utility-scale solar",
+    "Construction":3.6548069643,
+    "Pre-construction":56.7464452662,
+    "Announced":62.7433121299,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Onshore wind",
+    "Construction":1.859,
+    "Pre-construction":82.4276,
+    "Announced":106.113,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":11.3,
+    "Announced":60.925,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Bioenergy",
+    "Construction":0.05,
+    "Pre-construction":0.0,
+    "Announced":0.202,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Coal",
+    "Construction":0.14,
+    "Pre-construction":6.0,
+    "Announced":4.805,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":1.12,
+    "Announced":0.5,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Non-pumped hydro",
+    "Construction":4.75,
+    "Pre-construction":0.918,
+    "Announced":0.9,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Nuclear",
+    "Construction":0.11,
+    "Pre-construction":3.2,
+    "Announced":6.11,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Oil and gas",
+    "Construction":9.5075,
+    "Pre-construction":6.315,
+    "Announced":3.16,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Utility-scale solar",
+    "Construction":0.757,
+    "Pre-construction":1.9897903226,
+    "Announced":18.7596235484,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Onshore wind",
+    "Construction":0.097,
+    "Pre-construction":2.19,
+    "Announced":42.962,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Central Asia",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Bioenergy",
+    "Construction":2.4595,
+    "Pre-construction":2.2845,
+    "Announced":1.468,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Coal",
+    "Construction":204.571,
+    "Pre-construction":115.989,
+    "Announced":219.758,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Geothermal",
+    "Construction":0.0593,
+    "Pre-construction":0.0635,
+    "Announced":0.03,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Pumped hydro",
+    "Construction":169.051,
+    "Pre-construction":48.41,
+    "Announced":240.744,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Non-pumped hydro",
+    "Construction":79.528,
+    "Pre-construction":11.6,
+    "Announced":30.88,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Nuclear",
+    "Construction":55.137,
+    "Pre-construction":17.218,
+    "Announced":59.662,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Oil and gas",
+    "Construction":39.9552,
+    "Pre-construction":89.9614,
+    "Announced":68.4913,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Utility-scale solar",
+    "Construction":237.4395208064,
+    "Pre-construction":310.9813479938,
+    "Announced":225.3030139423,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Onshore wind",
+    "Construction":187.5873,
+    "Pre-construction":331.2185,
+    "Announced":159.6158,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Asia",
+    "Source":"Offshore wind",
+    "Construction":30.151,
+    "Pre-construction":91.5803,
+    "Announced":58.156,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Bioenergy",
+    "Construction":0.4134,
+    "Pre-construction":0.1765,
+    "Announced":0.01,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Coal",
+    "Construction":2.075,
+    "Pre-construction":1.455,
+    "Announced":3.887,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Geothermal",
+    "Construction":0.006,
+    "Pre-construction":0.0065,
+    "Announced":0.133,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Pumped hydro",
+    "Construction":0.84,
+    "Pre-construction":5.622,
+    "Announced":1.6,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Non-pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":2.255,
+    "Announced":2.082,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Nuclear",
+    "Construction":8.441,
+    "Pre-construction":27.108,
+    "Announced":28.681,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Oil and gas",
+    "Construction":16.8476,
+    "Pre-construction":19.9471,
+    "Announced":8.8,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Utility-scale solar",
+    "Construction":1.9824557801,
+    "Pre-construction":5.6401174864,
+    "Announced":3.4135917413,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Onshore wind",
+    "Construction":1.1132,
+    "Pre-construction":4.3209,
+    "Announced":3.8115,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Eastern Europe",
+    "Source":"Offshore wind",
+    "Construction":1.2,
+    "Pre-construction":9.806,
+    "Announced":8.4,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Bioenergy",
+    "Construction":1.1812,
+    "Pre-construction":0.6226,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Geothermal",
+    "Construction":0.354,
+    "Pre-construction":0.167,
+    "Announced":0.2945,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.167,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Non-pumped hydro",
+    "Construction":3.078,
+    "Pre-construction":13.696,
+    "Announced":16.422,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Nuclear",
+    "Construction":1.405,
+    "Pre-construction":0.0,
+    "Announced":1.2,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Oil and gas",
+    "Construction":13.3693,
+    "Pre-construction":18.0104,
+    "Announced":29.7546,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Utility-scale solar",
+    "Construction":11.1953197749,
+    "Pre-construction":175.0009393453,
+    "Announced":54.0461124525,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Onshore wind",
+    "Construction":3.9998,
+    "Pre-construction":44.945,
+    "Announced":37.641,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":1.4388,
+    "Announced":251.493,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Bioenergy",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.03,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Non-pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":0.858,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Oil and gas",
+    "Construction":0.0,
+    "Pre-construction":0.066,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Utility-scale solar",
+    "Construction":0.0,
+    "Pre-construction":0.0173205364,
+    "Announced":0.0622359962,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Onshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Melanesia",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Bioenergy",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Non-pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Oil and gas",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Utility-scale solar",
+    "Construction":0.0070218391,
+    "Pre-construction":0.0620765824,
+    "Announced":0.1582254406,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Onshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Bioenergy",
+    "Construction":0.153,
+    "Pre-construction":0.0,
+    "Announced":0.1,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Pumped hydro",
+    "Construction":0.3,
+    "Pre-construction":2.5,
+    "Announced":0.3,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Non-pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Nuclear",
+    "Construction":4.8,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Oil and gas",
+    "Construction":13.096,
+    "Pre-construction":2.16,
+    "Announced":8.367,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Utility-scale solar",
+    "Construction":12.8770032171,
+    "Pre-construction":40.8105816447,
+    "Announced":35.0539697368,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Onshore wind",
+    "Construction":4.098,
+    "Pre-construction":53.9125,
+    "Announced":0.557,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Africa",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":1.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Bioenergy",
+    "Construction":0.065,
+    "Pre-construction":0.334,
+    "Announced":0.116,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":1.25,
+    "Announced":3.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Geothermal",
+    "Construction":0.207,
+    "Pre-construction":2.004,
+    "Announced":2.65,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":36.574,
+    "Announced":11.838,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Non-pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":3.574,
+    "Announced":0.085,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Nuclear",
+    "Construction":1.4965,
+    "Pre-construction":11.516,
+    "Announced":29.282,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Oil and gas",
+    "Construction":53.1018,
+    "Pre-construction":230.62285,
+    "Announced":113.9896,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Utility-scale solar",
+    "Construction":23.1602416661,
+    "Pre-construction":83.3542602369,
+    "Announced":37.807671662,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Onshore wind",
+    "Construction":12.1543,
+    "Pre-construction":36.0958,
+    "Announced":11.0298,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern America",
+    "Source":"Offshore wind",
+    "Construction":5.895,
+    "Pre-construction":34.307,
+    "Announced":9.431,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Bioenergy",
+    "Construction":0.86,
+    "Pre-construction":0.6232,
+    "Announced":0.153,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Geothermal",
+    "Construction":0.047,
+    "Pre-construction":0.005,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":10.918,
+    "Announced":0.315,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Non-pumped hydro",
+    "Construction":0.093,
+    "Pre-construction":1.87,
+    "Announced":0.73,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Nuclear",
+    "Construction":3.44,
+    "Pre-construction":4.61,
+    "Announced":9.31,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Oil and gas",
+    "Construction":3.3002,
+    "Pre-construction":15.3423,
+    "Announced":6.6525,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Utility-scale solar",
+    "Construction":3.7000221011,
+    "Pre-construction":49.7534002222,
+    "Announced":11.7993725617,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Onshore wind",
+    "Construction":4.2488,
+    "Pre-construction":50.7648,
+    "Announced":10.3596,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Northern Europe",
+    "Source":"Offshore wind",
+    "Construction":6.74,
+    "Pre-construction":217.7934,
+    "Announced":57.353,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Bioenergy",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Non-pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Oil and gas",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Utility-scale solar",
+    "Construction":0.0271511111,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Onshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.042,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Polynesia",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Bioenergy",
+    "Construction":0.288,
+    "Pre-construction":0.7256,
+    "Announced":0.791,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Coal",
+    "Construction":9.518,
+    "Pre-construction":12.092,
+    "Announced":12.36,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Geothermal",
+    "Construction":0.8246,
+    "Pre-construction":1.986,
+    "Announced":1.953,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Pumped hydro",
+    "Construction":2.36,
+    "Pre-construction":9.7,
+    "Announced":4.738,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Non-pumped hydro",
+    "Construction":9.766,
+    "Pre-construction":20.387,
+    "Announced":13.428,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":2.4,
+    "Announced":10.79,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Oil and gas",
+    "Construction":21.1716,
+    "Pre-construction":33.058,
+    "Announced":51.9665,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Utility-scale solar",
+    "Construction":5.7214289444,
+    "Pre-construction":21.6537601401,
+    "Announced":81.955705447,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Onshore wind",
+    "Construction":2.2374,
+    "Pre-construction":30.4747,
+    "Announced":14.112,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Source":"Offshore wind",
+    "Construction":0.251,
+    "Pre-construction":46.2775,
+    "Announced":49.404,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Bioenergy",
+    "Construction":0.164,
+    "Pre-construction":0.161,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Coal",
+    "Construction":41.2115,
+    "Pre-construction":58.43,
+    "Announced":46.355,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Geothermal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Pumped hydro",
+    "Construction":12.46,
+    "Pre-construction":8.632,
+    "Announced":84.725,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Non-pumped hydro",
+    "Construction":28.904,
+    "Pre-construction":59.322,
+    "Announced":36.349,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Nuclear",
+    "Construction":11.257,
+    "Pre-construction":13.357,
+    "Announced":25.415,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Oil and gas",
+    "Construction":13.049,
+    "Pre-construction":9.864,
+    "Announced":13.473,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Utility-scale solar",
+    "Construction":99.1592404786,
+    "Pre-construction":48.7836857741,
+    "Announced":49.1667736668,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Onshore wind",
+    "Construction":25.7856,
+    "Pre-construction":7.8515,
+    "Announced":11.2531,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Asia",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":5.5,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Bioenergy",
+    "Construction":0.165,
+    "Pre-construction":0.0884,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":1.05,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Geothermal",
+    "Construction":0.02,
+    "Pre-construction":0.13,
+    "Announced":0.013,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Pumped hydro",
+    "Construction":0.88,
+    "Pre-construction":8.039,
+    "Announced":5.661,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Non-pumped hydro",
+    "Construction":0.356,
+    "Pre-construction":1.226,
+    "Announced":0.396,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":1.1,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Oil and gas",
+    "Construction":2.6665,
+    "Pre-construction":7.5916,
+    "Announced":3.3695,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Utility-scale solar",
+    "Construction":14.3315896056,
+    "Pre-construction":144.546665529,
+    "Announced":39.6397249521,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Onshore wind",
+    "Construction":3.7849,
+    "Pre-construction":59.0541,
+    "Announced":17.6462,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Southern Europe",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":57.945,
+    "Announced":19.1192,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Bioenergy",
+    "Construction":0.105,
+    "Pre-construction":0.5625,
+    "Announced":0.2015,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Coal",
+    "Construction":2.785,
+    "Pre-construction":5.57,
+    "Announced":8.06,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Geothermal",
+    "Construction":0.363,
+    "Pre-construction":1.772,
+    "Announced":0.702,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Pumped hydro",
+    "Construction":0.0,
+    "Pre-construction":1.5,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Non-pumped hydro",
+    "Construction":6.971,
+    "Pre-construction":27.61,
+    "Announced":1.916,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":6.124,
+    "Announced":21.4,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Oil and gas",
+    "Construction":2.6697,
+    "Pre-construction":17.264,
+    "Announced":18.434,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Utility-scale solar",
+    "Construction":8.4108907021,
+    "Pre-construction":51.2341775532,
+    "Announced":89.3827651511,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Onshore wind",
+    "Construction":5.6665,
+    "Pre-construction":11.4392,
+    "Announced":5.355,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.35,
+    "Announced":1.56,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Bioenergy",
+    "Construction":0.1,
+    "Pre-construction":0.405,
+    "Announced":0.213,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":1.738,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Geothermal",
+    "Construction":0.0245,
+    "Pre-construction":0.2494,
+    "Announced":0.0946,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Pumped hydro",
+    "Construction":0.156,
+    "Pre-construction":1.45,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Non-pumped hydro",
+    "Construction":1.401,
+    "Pre-construction":0.998,
+    "Announced":0.642,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Nuclear",
+    "Construction":4.8,
+    "Pre-construction":0.0,
+    "Announced":13.9,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Oil and gas",
+    "Construction":69.9815,
+    "Pre-construction":63.645,
+    "Announced":9.6749,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Utility-scale solar",
+    "Construction":20.3564557857,
+    "Pre-construction":69.6989963333,
+    "Announced":20.791819671,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Onshore wind",
+    "Construction":2.571,
+    "Pre-construction":32.3308,
+    "Announced":10.7678,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Asia",
+    "Source":"Offshore wind",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":4.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Bioenergy",
+    "Construction":0.055,
+    "Pre-construction":0.2885,
+    "Announced":0.869,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Coal",
+    "Construction":0.0,
+    "Pre-construction":0.0,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Geothermal",
+    "Construction":0.008,
+    "Pre-construction":0.005,
+    "Announced":0.012,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Pumped hydro",
+    "Construction":0.69,
+    "Pre-construction":3.0,
+    "Announced":0.055,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Non-pumped hydro",
+    "Construction":0.03,
+    "Pre-construction":0.795,
+    "Announced":0.0,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Nuclear",
+    "Construction":0.0,
+    "Pre-construction":6.6,
+    "Announced":6.6,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Oil and gas",
+    "Construction":2.5452,
+    "Pre-construction":8.922404,
+    "Announced":8.315,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Utility-scale solar",
+    "Construction":0.9890488321,
+    "Pre-construction":11.3358034169,
+    "Announced":1.8136038876,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Onshore wind",
+    "Construction":1.0748,
+    "Pre-construction":11.1476,
+    "Announced":8.7208,
+    "Toggle sub technologies":"Split wind"
+  },
+  {
+    "Country":"Western Europe",
+    "Source":"Offshore wind",
+    "Construction":2.864,
+    "Pre-construction":30.471,
+    "Announced":10.175,
     "Toggle sub technologies":"Split wind"
   },
   {

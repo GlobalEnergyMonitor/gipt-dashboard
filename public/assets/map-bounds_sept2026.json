@@ -1277,7 +1277,19 @@
     "lng_min": 19.07,
     "lng_max": 20.45
   },
-  "BRICS": {
+  "African Union": {
+    "lat_min": -35.02,
+    "lat_max": 37.69,
+    "lng_min": -25.61,
+    "lng_max": 58.27
+  },
+  "BRICS (original five)": {
+    "lat_min": -35.02,
+    "lat_max": 71.5,
+    "lng_min": -73.17,
+    "lng_max": 170.8
+  },
+  "BRICS+": {
     "lat_min": -35.02,
     "lat_max": 71.5,
     "lng_min": -73.17,
@@ -1289,7 +1301,13 @@
     "lng_min": -28.49,
     "lng_max": 34.57
   },
-  "G7": {
+  "G7 (excluding EU27)": {
+    "lat_min": 18.48,
+    "lat_max": 68.88,
+    "lng_min": -160.26,
+    "lng_max": 146.15
+  },
+  "G7 (including EU27)": {
     "lat_min": 18.48,
     "lat_max": 68.88,
     "lng_min": -160.26,
@@ -1307,11 +1325,161 @@
     "lng_min": -160.26,
     "lng_max": 178.48
   },
-  "African Union": {
+  "Least developed countries (LDC)": {
+    "lat_min": -30.31,
+    "lat_max": 35.22,
+    "lng_min": -17.93,
+    "lng_max": 173.64
+  },
+  "Landlocked developing countries (LLDC)": {
+    "lat_min": -30.31,
+    "lat_max": 55.4,
+    "lng_min": -69.27,
+    "lng_max": 115.05
+  },
+  "Small island developing states (SIDS)": {
+    "lat_min": -23.07,
+    "lat_max": 27.02,
+    "lng_min": -175.83,
+    "lng_max": 179.89
+  },
+  "Non-OECD (excluding China)": {
+    "lat_min": -47.8,
+    "lat_max": 71.5,
+    "lng_min": -175.83,
+    "lng_max": 179.89
+  },
+  "Africa": {
     "lat_min": -35.02,
     "lat_max": 37.69,
     "lng_min": -25.61,
-    "lng_max": 58.27
+    "lng_max": 72.9
+  },
+  "Americas": {
+    "lat_min": -53.44,
+    "lat_max": 68.88,
+    "lng_min": -160.26,
+    "lng_max": -34.35
+  },
+  "Asia": {
+    "lat_min": -10.85,
+    "lat_max": 55.4,
+    "lng_min": 25.47,
+    "lng_max": 146.15
+  },
+  "Europe": {
+    "lat_min": 27.26,
+    "lat_max": 71.51,
+    "lng_min": -28.49,
+    "lng_max": 170.8
+  },
+  "Oceania": {
+    "lat_min": -46.72,
+    "lat_max": 14.03,
+    "lng_min": -175.83,
+    "lng_max": 179.89
+  },
+  "Australia and New Zealand": {
+    "lat_min": -46.72,
+    "lat_max": -11.26,
+    "lng_min": 113.05,
+    "lng_max": 178.48
+  },
+  "Central Asia": {
+    "lat_min": 36.75,
+    "lat_max": 55.4,
+    "lng_min": 49.82,
+    "lng_max": 83.99
+  },
+  "Eastern Asia": {
+    "lat_min": 17.8,
+    "lat_max": 52.23,
+    "lng_min": 73.43,
+    "lng_max": 146.15
+  },
+  "Eastern Europe": {
+    "lat_min": 40.91,
+    "lat_max": 71.5,
+    "lng_min": 11.78,
+    "lng_max": 170.8
+  },
+  "Latin America and the Caribbean": {
+    "lat_min": -53.44,
+    "lat_max": 33.15,
+    "lng_min": -117.57,
+    "lng_max": -34.35
+  },
+  "Melanesia": {
+    "lat_min": -23.07,
+    "lat_max": -2.62,
+    "lng_min": 140.8,
+    "lng_max": 179.89
+  },
+  "Micronesia (GEM subregion)": {
+    "lat_min": -1.04,
+    "lat_max": 14.03,
+    "lng_min": 134.04,
+    "lng_max": 173.64
+  },
+  "Northern Africa": {
+    "lat_min": 10.95,
+    "lat_max": 37.69,
+    "lng_min": -16.18,
+    "lng_max": 37.73
+  },
+  "Northern America": {
+    "lat_min": 18.48,
+    "lat_max": 68.88,
+    "lng_min": -160.26,
+    "lng_max": -50.39
+  },
+  "Northern Europe": {
+    "lat_min": 48.68,
+    "lat_max": 71.51,
+    "lng_min": -23.18,
+    "lng_max": 30.93
+  },
+  "Polynesia": {
+    "lat_min": -21.64,
+    "lat_max": -13.33,
+    "lng_min": -175.83,
+    "lng_max": -148.81
+  },
+  "South-eastern Asia": {
+    "lat_min": -10.85,
+    "lat_max": 26.33,
+    "lng_min": 93.03,
+    "lng_max": 141.29
+  },
+  "Southern Asia": {
+    "lat_min": -1.13,
+    "lat_max": 39.87,
+    "lng_min": 43.67,
+    "lng_max": 96.13
+  },
+  "Southern Europe": {
+    "lat_min": 27.26,
+    "lat_max": 47.29,
+    "lng_min": -28.49,
+    "lng_max": 28.56
+  },
+  "Sub-Saharan Africa": {
+    "lat_min": -35.02,
+    "lat_max": 23.23,
+    "lng_min": -25.61,
+    "lng_max": 72.9
+  },
+  "Western Asia": {
+    "lat_min": 12.16,
+    "lat_max": 43.55,
+    "lng_min": 25.47,
+    "lng_max": 59.95
+  },
+  "Western Europe": {
+    "lat_min": 41.2,
+    "lat_max": 55.69,
+    "lng_min": -5.19,
+    "lng_max": 17.57
   },
   "World": {
     "lat_min": -53.44,

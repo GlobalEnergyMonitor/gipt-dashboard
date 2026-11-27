@@ -33,8 +33,7 @@ MAP_OUTPUT_FILE = (
     PUBLIC_DATA_DIRECTORY
     / f"operating_plants_map_{OUTPUT_VERSION}.json"
 )
-# The dashboard uses a manually curated map-bounds_edit.json. Keep newly
-# calculated bounds separate so they can be inspected before any live change.
+# Curated map-bounds_edit.json entries take precedence over calculated bounds.
 MAP_BOUNDS_REVIEW_FILE = (
     PUBLIC_ASSETS_DIRECTORY / f"map-bounds_{OUTPUT_VERSION}.json"
 )
@@ -97,19 +96,22 @@ WIND_MINIMUM_CAPACITY_MW = 10
 OIL_GAS_MINIMUM_CAPACITY_MW = 50
 OIL_GAS_EU_UK_MINIMUM_CAPACITY_MW = 20
 
-DASHBOARD_GROUPS = ["BRICS", "EU27", "G7", "G20", "OECD", "African Union"]
 GROUP_MEMBERSHIP_COLUMNS = {
-    # The dashboard's BRICS grouping follows the ten-member BRICS+ definition
-    # used in the August workbook, while retaining the shorter display label.
-    "BRICS": (
+    "African Union": "African Union",
+    "BRICS (original five)": "BRICS (Brazil, Russia, India China, South Africa)",
+    "BRICS+": (
         "BRICS+ (Brazil, Russia, India, China, South Africa, Ethiopia, the "
         "United Arab Emirates, Iran, Egypt, and Indonesia)"
     ),
     "EU27": "EU27",
-    "G7": "G7 (including EU27)",
+    "G7 (excluding EU27)": "G7 (excluding EU27)",
+    "G7 (including EU27)": "G7 (including EU27)",
     "G20": "G20 (including EU27 and African Union)",
     "OECD": "OECD",
-    "African Union": "African Union",
+    "Least developed countries (LDC)": "Least Developed Countries (LDC)",
+    "Landlocked developing countries (LLDC)": "Land Locked Developing Countries (LLDC)",
+    "Small island developing states (SIDS)": "Small Island Developing States (SIDS)",
+    "Non-OECD (excluding China)": "Non-OECD (exc. China)",
 }
 FOSSIL_TYPES = {"coal", "oil/gas"}
 
@@ -139,7 +141,7 @@ gipt = pd.read_excel(
 gipt_regions = pd.read_excel(
     GIPT_FILE,
     sheet_name=REGIONS_SHEET,
-    usecols=[REGION_COUNTRY_COLUMN, *GROUP_MEMBERSHIP_COLUMNS.values()],
+    usecols=[REGION_COUNTRY_COLUMN, "GEM region", "GEM subregion", *GROUP_MEMBERSHIP_COLUMNS.values()],
 )
 gipt_regions = gipt_regions.dropna(subset=[REGION_COUNTRY_COLUMN]).copy()
 
@@ -517,7 +519,33 @@ print(f"Solar rows harmonized to MWac: {len(solar):,}")
 # 1: TEXT CONFIG (for initialising the list of countries)
 ################################################################################
 
-dashboard_selections = ["World", *DASHBOARD_GROUPS, *list(all_countries)]
+group_members = {
+    group: set(gipt_regions.loc[gipt_regions[column].eq(1), REGION_COUNTRY_COLUMN])
+    for group, column in GROUP_MEMBERSHIP_COLUMNS.items()
+}
+sections = {"Country groups": sorted(group_members)}
+for column, section in [("GEM region", "GEM regions"), ("GEM subregion", "GEM subregions")]:
+    memberships = gipt_regions.groupby(column)[REGION_COUNTRY_COLUMN].agg(set).to_dict()
+    # Micronesia is both a GEM subregion and an individual country/area.
+    memberships = {
+        f"{name} ({column})" if name in gipt_region_countries else name: members
+        for name, members in memberships.items()
+    }
+    if group_members.keys() & memberships.keys():
+        raise ValueError(f"Duplicate geography names in {section}")
+    group_members.update(memberships)
+    sections[section] = sorted(memberships)
+
+DASHBOARD_GROUPS = list(group_members)
+dashboard_selections = ["World", *DASHBOARD_GROUPS, *all_countries]
+# Retain the curated country selector; the downloads cover additional areas.
+with (PUBLIC_ASSETS_DIRECTORY / "text-config.json").open(encoding="utf-8") as source:
+    curated = {row["Country"] for row in json.load(source)["dropdown"]}
+sections["Countries and areas"] = [name for name in all_countries if name in curated]
+if len(set(dashboard_selections)) != len(dashboard_selections):
+    raise ValueError("Dashboard selection names must be unique across sections")
+with (PUBLIC_ASSETS_DIRECTORY / f"geographies_{OUTPUT_VERSION}.json").open("w", encoding="utf-8") as output:
+    json.dump(sections, output, indent=2, ensure_ascii=False)
 text_config_initializer = pd.DataFrame(
     {
         "Country": dashboard_selections,
@@ -535,15 +563,6 @@ text_config_initializer.to_json(
 ################################################################################
 # 2: TICKERS
 ################################################################################
-
-group_members = {
-    group: set(
-        gipt_regions.loc[
-            gipt_regions[membership_column].eq(1), REGION_COUNTRY_COLUMN
-        ].dropna()
-    )
-    for group, membership_column in GROUP_MEMBERSHIP_COLUMNS.items()
-}
 
 group_member_counts = {
     group: len(members) for group, members in group_members.items()
@@ -1726,11 +1745,12 @@ age_categories = [
     "30-39 years",
     "40-49 years",
     "50+ years",
+    "Unknown age",
 ]
 
 age_operating_source = gipt_country.loc[
     gipt_country["Status"].eq("operating"),
-    ["Country/area", "Type", "Capacity (MW)", "Start year"],
+    ["Country/area", "Type", "Technology", "Capacity (MW)", "Start year"],
 ].copy()
 
 age_missing_start = age_operating_source.loc[
@@ -1740,15 +1760,12 @@ age_future_start = age_operating_source.loc[
     age_operating_source["Start year"].gt(AGE_REFERENCE_YEAR)
 ]
 
+if not age_future_start.empty:
+    raise ValueError("Operating records have Start year after the age reference year")
 print(
-    "Operating age rows excluded because Start year is missing: "
-    f"{len(age_missing_start):,} "
+    "Operating capacity with unknown age: "
+    f"{len(age_missing_start):,} rows "
     f"({age_missing_start['Capacity (MW)'].sum():,.1f} MW)"
-)
-print(
-    f"Operating age rows excluded because Start year is after {AGE_REFERENCE_YEAR}: "
-    f"{len(age_future_start):,} "
-    f"({age_future_start['Capacity (MW)'].sum():,.1f} MW)"
 )
 
 age_known_source = age_operating_source.loc[
@@ -1764,25 +1781,47 @@ if age_known_source["Age"].lt(0).any():
 age_known_source["Age Category"] = pd.cut(
     age_known_source["Age"],
     bins=[-1, 9, 19, 29, 39, 49, np.inf],
-    labels=age_categories,
+    labels=age_categories[:-1],
     ordered=True,
 )
 
+age_missing_start = age_missing_start.copy()
+age_missing_start["Age Category"] = "Unknown age"
+age_source = pd.concat([age_known_source, age_missing_start], ignore_index=True)
+age_source["Age Category"] = pd.Categorical(
+    age_source["Age Category"], categories=age_categories, ordered=True
+)
+
+# Reuse the tracker subtype labels from the development chart. A missing
+# Start year stays in Unknown age when the wind/hydro subtype is known.
+age_subtype_parts = []
+for kind, labels in subtype_labels.items():
+    records = age_source.loc[age_source["Type"].eq(kind)].copy()
+    technology = records["Technology"].str.strip().str.lower()
+    records["Type"] = technology.map(labels)
+    age_subtype_parts.append(records.loc[records["Type"].notna()])
+
+age_all_types = [
+    *dashboard_type_order,
+    *subtype_order["wind"],
+    *subtype_order["hydropower"],
+]
+age_split_order = [
+    source for kind in dashboard_type_order
+    for source in subtype_order.get(kind, [type_display_names[kind]])
+]
 age_by_country = (
-    age_known_source.groupby(
+    pd.concat([age_source, *age_subtype_parts], ignore_index=True).groupby(
         ["Country/area", "Type", "Age Category"],
         observed=True,
         as_index=False,
     )["Capacity (MW)"]
     .sum()
 )
-operating_totals_by_country = (
-    age_operating_source.groupby("Country/area", as_index=False)[
-        "Capacity (MW)"
-    ]
+operating_by_country_type = (
+    age_operating_source.groupby(["Country/area", "Type"], as_index=False)["Capacity (MW)"]
     .sum()
 )
-
 age_scopes = [("World", None)]
 age_scopes.extend(
     (group, group_members[group]) for group in DASHBOARD_GROUPS
@@ -1790,116 +1829,115 @@ age_scopes.extend(
 age_scopes.extend((country, {country}) for country in all_countries)
 
 age_breakdown_parts = []
+age_split_parts = []
 
 for selection, member_countries in age_scopes:
     scope_age = age_by_country
-    scope_operating_totals = operating_totals_by_country
+    scope_operating = operating_by_country_type
 
     if member_countries is not None:
         scope_age = scope_age.loc[
             scope_age["Country/area"].isin(member_countries)
         ]
-        scope_operating_totals = scope_operating_totals.loc[
-            scope_operating_totals["Country/area"].isin(member_countries)
+        scope_operating = scope_operating.loc[
+            scope_operating["Country/area"].isin(member_countries)
         ]
 
-    scope_total_capacity = scope_operating_totals["Capacity (MW)"].sum()
-    if scope_age.empty or scope_total_capacity <= 0:
-        continue
+    age_grouped = (
+        scope_age.groupby(["Type", "Age Category"], observed=True)["Capacity (MW)"]
+        .sum().unstack(fill_value=0.0)
+        .reindex(index=age_all_types, columns=age_categories, fill_value=0.0)
+    )
+    expected_by_type = (
+        scope_operating.groupby("Type")["Capacity (MW)"]
+        .sum().reindex(dashboard_type_order, fill_value=0.0)
+    )
+    if not np.allclose(
+        age_grouped.loc[dashboard_type_order].sum(axis=1).to_numpy(),
+        expected_by_type.to_numpy(),
+        rtol=0, atol=1e-6,
+    ):
+        raise ValueError(f"Age segments do not conserve operating capacity: {selection}")
+    for kind, subtypes in subtype_order.items():
+        unclassified = age_grouped.loc[kind] - age_grouped.loc[subtypes].sum(axis=0)
+        if unclassified.lt(-1e-6).any():
+            raise ValueError(f"Age subtypes exceed {kind} capacity: {selection}")
 
-    age_grouped = scope_age.groupby(
-        ["Type", "Age Category"], observed=True
-    )["Capacity (MW)"].sum()
-    present_types = [
-        facility_type
-        for facility_type in dashboard_type_order
-        if facility_type in age_grouped.index.get_level_values("Type")
-    ]
-    if not present_types:
-        continue
-
-    complete_age_index = pd.MultiIndex.from_product(
-        [present_types, age_categories],
-        names=["Type", "Age Category"],
-    )
-    selection_age = (
-        age_grouped.reindex(complete_age_index, fill_value=0.0)
-        .rename("Capacity (MW)")
-        .reset_index()
-    )
-    selection_age["Country"] = selection
-    selection_age["Type"] = selection_age["Type"].map(type_display_names)
-    selection_age["Capacity (GW)"] = (
-        selection_age["Capacity (MW)"] / 1_000
-    )
-
-    # Use all operating capacity as the denominator, including rows whose age
-    # is unknown. Known age bubbles therefore do not falsely sum to 100% when
-    # some operating capacity lacks a Start year.
-    selection_age["Capacity %"] = (
-        selection_age["Capacity (MW)"] / scope_total_capacity * 100
-    )
+    selection_age = age_grouped.div(1_000).rename(index=type_display_names)
+    selection_age.index.name = "Type"
+    selection_age.insert(0, "Country", selection)
     age_breakdown_parts.append(
-        selection_age[
-            [
-                "Country",
-                "Type",
-                "Age Category",
-                "Capacity (GW)",
-                "Capacity %",
-            ]
+        selection_age.loc[dashboard_display_type_order].reset_index()[
+            ["Country", "Type", *age_categories]
+        ]
+    )
+    age_split_parts.append(
+        selection_age.loc[age_split_order].reset_index()[
+            ["Country", "Type", *age_categories]
         ]
     )
 
 age_breakdown = pd.concat(age_breakdown_parts, ignore_index=True)
 
-if age_breakdown.duplicated(
-    ["Country", "Type", "Age Category"]
-).any():
-    raise ValueError("Age breakdown contains duplicate category rows")
+if len(age_breakdown) != len(dashboard_selections) * len(dashboard_type_order):
+    raise ValueError("Age breakdown is missing geography/technology rows")
+if age_breakdown.duplicated(["Country", "Type"]).any():
+    raise ValueError("Age breakdown contains duplicate geography/technology rows")
 if age_breakdown.isna().any().any():
     raise ValueError("Age breakdown contains missing values")
 if not np.isfinite(
-    age_breakdown[["Capacity (GW)", "Capacity %"]].to_numpy()
+    age_breakdown[age_categories].to_numpy()
 ).all():
     raise ValueError("Age breakdown contains non-finite values")
-if age_breakdown["Capacity (GW)"].lt(0).any():
+if age_breakdown[age_categories].lt(0).any().any():
     raise ValueError("Age breakdown contains negative capacity")
-if not age_breakdown["Capacity %"].between(0, 100).all():
-    raise ValueError("Age breakdown percentages must be between 0 and 100")
 
-world_known_age_capacity = age_breakdown.loc[
-    age_breakdown["Country"].eq("World"), "Capacity (GW)"
-].sum()
+world_age_capacity = age_breakdown.loc[
+    age_breakdown["Country"].eq("World"), age_categories
+].to_numpy().sum()
 world_operating_capacity = age_operating_source["Capacity (MW)"].sum() / 1_000
 if not np.isclose(
-    world_known_age_capacity,
-    age_known_source["Capacity (MW)"].sum() / 1_000,
+    world_age_capacity, world_operating_capacity,
 ):
-    raise ValueError("World age buckets do not conserve known-age capacity")
+    raise ValueError("World age buckets do not conserve operating capacity")
+
+age_columns = ["Country", "Type", *age_categories]
+age_feed = pd.concat([
+    age_breakdown.assign(**{"Toggle sub technologies": "Wind combined; hydro combined"}),
+    pd.concat(age_split_parts, ignore_index=True)[age_columns].assign(
+        **{"Toggle sub technologies": "Split wind"}
+    ),
+], ignore_index=True)
+if len(age_feed) != len(age_scopes) * (
+    len(dashboard_type_order) + len(age_split_order)
+):
+    raise ValueError("Age feed is missing geography/view/technology rows")
+if age_feed.duplicated(["Country", "Toggle sub technologies", "Type"]).any():
+    raise ValueError("Age feed contains duplicate geography/view/technology rows")
+if age_feed.isna().any().any():
+    raise ValueError("Age feed contains missing values")
+if not np.isfinite(age_feed[age_categories].to_numpy()).all():
+    raise ValueError("Age feed contains non-finite capacity")
+if age_feed[age_categories].lt(0).any().any():
+    raise ValueError("Age feed contains negative capacity")
 
 age_breakdown.to_csv(
     AGE_BREAKDOWN_CSV_FILE,
     index=False,
     encoding="utf-8-sig",
 )
-age_breakdown.to_json(
+age_feed.to_json(
     AGE_BREAKDOWN_JSON_FILE,
     orient="records",
     indent=2,
     force_ascii=False,
 )
 
-age_coverage = (
-    world_known_age_capacity / world_operating_capacity
-    if world_operating_capacity
-    else 0.0
-)
 print(
-    "World operating capacity with a usable Start year: "
-    f"{age_coverage:.2%}"
+    "World operating capacity with unknown age: "
+    f"{age_missing_start['Capacity (MW)'].sum() / 1_000:,.3f} GW"
 )
-print(f"Age-breakdown rows written: {len(age_breakdown):,}")
+print(f"Age-breakdown chart rows written: {len(age_feed):,}")
 
 
 ################################################################################

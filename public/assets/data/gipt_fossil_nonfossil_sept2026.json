@@ -24,25 +24,73 @@
     "Fossil":4464.36954
   },
   {
-    "Country":"BRICS",
+    "Country":"African Union",
+    "Status":"Announced",
+    "Non-fossil":202.259234888,
+    "Fossil":34.861
+  },
+  {
+    "Country":"African Union",
+    "Status":"Pre-construction",
+    "Non-fossil":234.3459591979,
+    "Fossil":24.994
+  },
+  {
+    "Country":"African Union",
+    "Status":"Construction",
+    "Non-fossil":54.8963939192,
+    "Fossil":18.5507
+  },
+  {
+    "Country":"African Union",
+    "Status":"Operating",
+    "Non-fossil":78.3272729248,
+    "Fossil":185.1304
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Status":"Announced",
+    "Non-fossil":1204.3092045714,
+    "Fossil":331.1772
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Status":"Pre-construction",
+    "Non-fossil":999.054744604,
+    "Fossil":269.9071
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Status":"Construction",
+    "Non-fossil":917.2992360335,
+    "Fossil":283.6683
+  },
+  {
+    "Country":"BRICS (original five)",
+    "Status":"Operating",
+    "Non-fossil":2073.1889614476,
+    "Fossil":1963.8382
+  },
+  {
+    "Country":"BRICS+",
     "Status":"Announced",
     "Non-fossil":1254.5277087262,
     "Fossil":353.8622
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Status":"Pre-construction",
     "Non-fossil":1082.9826177215,
     "Fossil":287.7621
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Status":"Construction",
     "Non-fossil":959.0136977328,
     "Fossil":305.6463
   },
   {
-    "Country":"BRICS",
+    "Country":"BRICS+",
     "Status":"Operating",
     "Non-fossil":2130.6623522801,
     "Fossil":2226.7458
@@ -72,25 +120,49 @@
     "Fossil":280.1572
   },
   {
-    "Country":"G7",
+    "Country":"G7 (excluding EU27)",
+    "Status":"Announced",
+    "Non-fossil":190.2016533667,
+    "Fossil":140.5128
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Status":"Pre-construction",
+    "Non-fossil":406.4517151152,
+    "Fossil":261.106354
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Status":"Construction",
+    "Non-fossil":71.3450859156,
+    "Fossil":59.629
+  },
+  {
+    "Country":"G7 (excluding EU27)",
+    "Status":"Operating",
+    "Non-fossil":1050.2525294662,
+    "Fossil":1103.8402
+  },
+  {
+    "Country":"G7 (including EU27)",
     "Status":"Announced",
     "Non-fossil":326.3247259456,
     "Fossil":147.6248
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Status":"Pre-construction",
     "Non-fossil":880.1913617908,
     "Fossil":276.678154
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Status":"Construction",
     "Non-fossil":100.7118261438,
     "Fossil":72.5417
   },
   {
-    "Country":"G7",
+    "Country":"G7 (including EU27)",
     "Status":"Operating",
     "Non-fossil":1373.6201091803,
     "Fossil":1257.0408
@@ -144,28 +216,628 @@
     "Fossil":1519.2059
   },
   {
-    "Country":"African Union",
+    "Country":"Least developed countries (LDC)",
     "Status":"Announced",
-    "Non-fossil":202.259234888,
+    "Non-fossil":156.9511581975,
+    "Fossil":25.747
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Status":"Pre-construction",
+    "Non-fossil":106.0722675403,
+    "Fossil":15.08
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Status":"Construction",
+    "Non-fossil":20.1712088081,
+    "Fossil":8.497
+  },
+  {
+    "Country":"Least developed countries (LDC)",
+    "Status":"Operating",
+    "Non-fossil":56.759500418,
+    "Fossil":44.7979
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Status":"Announced",
+    "Non-fossil":132.6071363127,
+    "Fossil":19.722
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Status":"Pre-construction",
+    "Non-fossil":66.7500449274,
+    "Fossil":24.071
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Status":"Construction",
+    "Non-fossil":21.7755169075,
+    "Fossil":13.2825
+  },
+  {
+    "Country":"Landlocked developing countries (LLDC)",
+    "Status":"Operating",
+    "Non-fossil":68.7990812899,
+    "Fossil":65.0019
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Status":"Announced",
+    "Non-fossil":4.9714782467,
+    "Fossil":1.245
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Status":"Pre-construction",
+    "Non-fossil":4.83692861,
+    "Fossil":1.843
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Status":"Construction",
+    "Non-fossil":1.2152026909,
+    "Fossil":2.91
+  },
+  {
+    "Country":"Small island developing states (SIDS)",
+    "Status":"Operating",
+    "Non-fossil":5.8339722468,
+    "Fossil":31.7569
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Status":"Announced",
+    "Non-fossil":1101.2326659154,
+    "Fossil":212.1165
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Status":"Pre-construction",
+    "Non-fossil":860.630862186,
+    "Fossil":246.8696
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Status":"Construction",
+    "Non-fossil":309.7334789845,
+    "Fossil":196.0636
+  },
+  {
+    "Country":"Non-OECD (excluding China)",
+    "Status":"Operating",
+    "Non-fossil":906.05667149,
+    "Fossil":1449.98274
+  },
+  {
+    "Country":"Africa",
+    "Status":"Announced",
+    "Non-fossil":202.459234888,
     "Fossil":34.861
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Status":"Pre-construction",
     "Non-fossil":234.3459591979,
     "Fossil":24.994
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Status":"Construction",
     "Non-fossil":54.8963939192,
     "Fossil":18.5507
   },
   {
-    "Country":"African Union",
+    "Country":"Africa",
     "Status":"Operating",
-    "Non-fossil":78.3272729248,
-    "Fossil":185.1304
+    "Non-fossil":79.1614176916,
+    "Fossil":185.35
+  },
+  {
+    "Country":"Americas",
+    "Status":"Announced",
+    "Non-fossil":471.3740841145,
+    "Fossil":146.7442
+  },
+  {
+    "Country":"Americas",
+    "Status":"Pre-construction",
+    "Non-fossil":452.4113995823,
+    "Fossil":249.88325
+  },
+  {
+    "Country":"Americas",
+    "Status":"Construction",
+    "Non-fossil":64.2843614409,
+    "Fossil":66.4711
+  },
+  {
+    "Country":"Americas",
+    "Status":"Operating",
+    "Non-fossil":982.5251617931,
+    "Fossil":947.53124
+  },
+  {
+    "Country":"Asia",
+    "Status":"Announced",
+    "Non-fossil":1306.8371362755,
+    "Fossil":430.0437
+  },
+  {
+    "Country":"Asia",
+    "Status":"Pre-construction",
+    "Non-fossil":1218.453580564,
+    "Fossil":397.0924
+  },
+  {
+    "Country":"Asia",
+    "Status":"Construction",
+    "Non-fossil":997.4323460151,
+    "Fossil":409.1053
+  },
+  {
+    "Country":"Asia",
+    "Status":"Operating",
+    "Non-fossil":2227.9737440931,
+    "Fossil":2792.3222
+  },
+  {
+    "Country":"Europe",
+    "Status":"Announced",
+    "Non-fossil":250.4906931428,
+    "Fossil":31.024
+  },
+  {
+    "Country":"Europe",
+    "Status":"Pre-construction",
+    "Non-fossil":727.2048866545,
+    "Fossil":54.308404
+  },
+  {
+    "Country":"Europe",
+    "Status":"Construction",
+    "Non-fossil":58.3732163189,
+    "Fossil":27.4345
+  },
+  {
+    "Country":"Europe",
+    "Status":"Operating",
+    "Non-fossil":814.05969967,
+    "Fossil":496.528
+  },
+  {
+    "Country":"Oceania",
+    "Status":"Announced",
+    "Non-fossil":232.7257735667,
+    "Fossil":5.3921
+  },
+  {
+    "Country":"Oceania",
+    "Status":"Pre-construction",
+    "Non-fossil":163.458442385,
+    "Fossil":2.2222
+  },
+  {
+    "Country":"Oceania",
+    "Status":"Construction",
+    "Non-fossil":7.9479799145,
+    "Fossil":0.835
+  },
+  {
+    "Country":"Oceania",
+    "Status":"Operating",
+    "Non-fossil":44.9264616534,
+    "Fossil":42.6381
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Status":"Announced",
+    "Non-fossil":232.4333121299,
+    "Fossil":5.3921
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Status":"Pre-construction",
+    "Non-fossil":162.5210452662,
+    "Fossil":2.1562
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Status":"Construction",
+    "Non-fossil":7.9138069643,
+    "Fossil":0.835
+  },
+  {
+    "Country":"Australia and New Zealand",
+    "Status":"Operating",
+    "Non-fossil":44.132484776,
+    "Fossil":41.7583
+  },
+  {
+    "Country":"Central Asia",
+    "Status":"Announced",
+    "Non-fossil":72.6476235484,
+    "Fossil":7.965
+  },
+  {
+    "Country":"Central Asia",
+    "Status":"Pre-construction",
+    "Non-fossil":12.1967903226,
+    "Fossil":12.315
+  },
+  {
+    "Country":"Central Asia",
+    "Status":"Construction",
+    "Non-fossil":6.059,
+    "Fossil":9.6475
+  },
+  {
+    "Country":"Central Asia",
+    "Status":"Operating",
+    "Non-fossil":20.1225545161,
+    "Fossil":44.8999
+  },
+  {
+    "Country":"Eastern Asia",
+    "Status":"Announced",
+    "Non-fossil":778.4168139423,
+    "Fossil":288.2493
+  },
+  {
+    "Country":"Eastern Asia",
+    "Status":"Pre-construction",
+    "Non-fossil":815.6156479938,
+    "Fossil":205.9504
+  },
+  {
+    "Country":"Eastern Asia",
+    "Status":"Construction",
+    "Non-fossil":761.6056208064,
+    "Fossil":244.5262
+  },
+  {
+    "Country":"Eastern Asia",
+    "Status":"Operating",
+    "Non-fossil":1756.7663623612,
+    "Fossil":1755.3144
+  },
+  {
+    "Country":"Eastern Europe",
+    "Status":"Announced",
+    "Non-fossil":48.3611917413,
+    "Fossil":12.687
+  },
+  {
+    "Country":"Eastern Europe",
+    "Status":"Pre-construction",
+    "Non-fossil":55.7750174864,
+    "Fossil":21.4021
+  },
+  {
+    "Country":"Eastern Europe",
+    "Status":"Construction",
+    "Non-fossil":13.9960557801,
+    "Fossil":18.9226
+  },
+  {
+    "Country":"Eastern Europe",
+    "Status":"Operating",
+    "Non-fossil":180.6301471423,
+    "Fossil":226.4128
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Status":"Announced",
+    "Non-fossil":369.1346124525,
+    "Fossil":29.7546
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Status":"Pre-construction",
+    "Non-fossil":244.6523393453,
+    "Fossil":18.0104
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Status":"Construction",
+    "Non-fossil":21.3063197749,
+    "Fossil":13.3693
+  },
+  {
+    "Country":"Latin America and the Caribbean",
+    "Status":"Operating",
+    "Non-fossil":340.9818001951,
+    "Fossil":159.67424
+  },
+  {
+    "Country":"Melanesia",
+    "Status":"Announced",
+    "Non-fossil":0.0922359962,
+    "Fossil":0.0
+  },
+  {
+    "Country":"Melanesia",
+    "Status":"Pre-construction",
+    "Non-fossil":0.8753205364,
+    "Fossil":0.066
+  },
+  {
+    "Country":"Melanesia",
+    "Status":"Construction",
+    "Non-fossil":0.0,
+    "Fossil":0.0
+  },
+  {
+    "Country":"Melanesia",
+    "Status":"Operating",
+    "Non-fossil":0.6508694904,
+    "Fossil":0.6818
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Status":"Announced",
+    "Non-fossil":0.1582254406,
+    "Fossil":0.0
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Status":"Pre-construction",
+    "Non-fossil":0.0620765824,
+    "Fossil":0.0
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Status":"Construction",
+    "Non-fossil":0.0070218391,
+    "Fossil":0.0
+  },
+  {
+    "Country":"Micronesia (GEM subregion)",
+    "Status":"Operating",
+    "Non-fossil":0.1113740843,
+    "Fossil":0.198
+  },
+  {
+    "Country":"Northern Africa",
+    "Status":"Announced",
+    "Non-fossil":37.6639697368,
+    "Fossil":8.367
+  },
+  {
+    "Country":"Northern Africa",
+    "Status":"Pre-construction",
+    "Non-fossil":108.8230816447,
+    "Fossil":2.16
+  },
+  {
+    "Country":"Northern Africa",
+    "Status":"Construction",
+    "Non-fossil":32.4480032171,
+    "Fossil":13.096
+  },
+  {
+    "Country":"Northern Africa",
+    "Status":"Operating",
+    "Non-fossil":18.3140949342,
+    "Fossil":108.378
+  },
+  {
+    "Country":"Northern America",
+    "Status":"Announced",
+    "Non-fossil":102.239471662,
+    "Fossil":116.9896
+  },
+  {
+    "Country":"Northern America",
+    "Status":"Pre-construction",
+    "Non-fossil":207.7590602369,
+    "Fossil":231.87285
+  },
+  {
+    "Country":"Northern America",
+    "Status":"Construction",
+    "Non-fossil":42.9780416661,
+    "Fossil":53.1018
+  },
+  {
+    "Country":"Northern America",
+    "Status":"Operating",
+    "Non-fossil":641.5433615979,
+    "Fossil":787.857
+  },
+  {
+    "Country":"Northern Europe",
+    "Status":"Announced",
+    "Non-fossil":90.0199725617,
+    "Fossil":6.6525
+  },
+  {
+    "Country":"Northern Europe",
+    "Status":"Pre-construction",
+    "Non-fossil":336.5858002222,
+    "Fossil":15.3423
+  },
+  {
+    "Country":"Northern Europe",
+    "Status":"Construction",
+    "Non-fossil":19.1288221011,
+    "Fossil":3.3002
+  },
+  {
+    "Country":"Northern Europe",
+    "Status":"Operating",
+    "Non-fossil":177.4345028897,
+    "Fossil":54.8032
+  },
+  {
+    "Country":"Polynesia",
+    "Status":"Announced",
+    "Non-fossil":0.042,
+    "Fossil":0.0
+  },
+  {
+    "Country":"Polynesia",
+    "Status":"Pre-construction",
+    "Non-fossil":0.0,
+    "Fossil":0.0
+  },
+  {
+    "Country":"Polynesia",
+    "Status":"Construction",
+    "Non-fossil":0.0271511111,
+    "Fossil":0.0
+  },
+  {
+    "Country":"Polynesia",
+    "Status":"Operating",
+    "Non-fossil":0.0317333027,
+    "Fossil":0.0
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Status":"Announced",
+    "Non-fossil":189.445605447,
+    "Fossil":64.3265
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Status":"Pre-construction",
+    "Non-fossil":140.5712601401,
+    "Fossil":45.15
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Status":"Construction",
+    "Non-fossil":21.6134289444,
+    "Fossil":30.6896
+  },
+  {
+    "Country":"South-eastern Asia",
+    "Status":"Operating",
+    "Non-fossil":101.1596227754,
+    "Fossil":239.4184
+  },
+  {
+    "Country":"Southern Asia",
+    "Status":"Announced",
+    "Non-fossil":214.7178736668,
+    "Fossil":59.828
+  },
+  {
+    "Country":"Southern Asia",
+    "Status":"Pre-construction",
+    "Non-fossil":142.3456857741,
+    "Fossil":68.294
+  },
+  {
+    "Country":"Southern Asia",
+    "Status":"Construction",
+    "Non-fossil":178.7453404786,
+    "Fossil":54.2605
+  },
+  {
+    "Country":"Southern Asia",
+    "Status":"Operating",
+    "Non-fossil":242.581277198,
+    "Fossil":419.2476
+  },
+  {
+    "Country":"Southern Europe",
+    "Status":"Announced",
+    "Non-fossil":83.8641249521,
+    "Fossil":3.3695
+  },
+  {
+    "Country":"Southern Europe",
+    "Status":"Pre-construction",
+    "Non-fossil":271.201165529,
+    "Fossil":8.6416
+  },
+  {
+    "Country":"Southern Europe",
+    "Status":"Construction",
+    "Non-fossil":19.5374896056,
+    "Fossil":2.6665
+  },
+  {
+    "Country":"Southern Europe",
+    "Status":"Operating",
+    "Non-fossil":169.0001060995,
+    "Fossil":109.0949
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Status":"Announced",
+    "Non-fossil":164.7952651511,
+    "Fossil":26.494
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Status":"Pre-construction",
+    "Non-fossil":125.5228775532,
+    "Fossil":22.834
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Status":"Construction",
+    "Non-fossil":22.4483907021,
+    "Fossil":5.4547
+  },
+  {
+    "Country":"Sub-Saharan Africa",
+    "Status":"Operating",
+    "Non-fossil":60.8473227574,
+    "Fossil":76.972
+  },
+  {
+    "Country":"Western Asia",
+    "Status":"Announced",
+    "Non-fossil":51.609219671,
+    "Fossil":9.6749
+  },
+  {
+    "Country":"Western Asia",
+    "Status":"Pre-construction",
+    "Non-fossil":107.7241963333,
+    "Fossil":65.383
+  },
+  {
+    "Country":"Western Asia",
+    "Status":"Construction",
+    "Non-fossil":29.4089557857,
+    "Fossil":69.9815
+  },
+  {
+    "Country":"Western Asia",
+    "Status":"Operating",
+    "Non-fossil":107.3439272424,
+    "Fossil":333.4419
+  },
+  {
+    "Country":"Western Europe",
+    "Status":"Announced",
+    "Non-fossil":28.2454038876,
+    "Fossil":8.315
+  },
+  {
+    "Country":"Western Europe",
+    "Status":"Pre-construction",
+    "Non-fossil":63.6429034169,
+    "Fossil":8.922404
+  },
+  {
+    "Country":"Western Europe",
+    "Status":"Construction",
+    "Non-fossil":5.7108488321,
+    "Fossil":2.5452
+  },
+  {
+    "Country":"Western Europe",
+    "Status":"Operating",
+    "Non-fossil":286.9949435385,
+    "Fossil":106.2171
   },
   {
     "Country":"Afghanistan",
